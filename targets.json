@@ -1,0 +1,77 @@
+{
+ "_aciklama": "Tarayıcıyla okunacak kadro sayfaları. Sabah görevi buraya yeni sayfa ekleyebilir. Alanlar: uni, birim, bolum, url, isteğe bağlı bekle_ms.",
+ "sayfalar": [
+  {
+   "uni": "Üsküdar Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://uskudar.edu.tr/en/fhs/occupational-health-and-safety-academic-staff"
+  },
+  {
+   "uni": "İstanbul Yeni Yüzyıl Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://yeniyuzyil.edu.tr/fakulteler/saglik-bilimleri-fakultesi/is-sagligi-ve-guvenligi/akademik-kadro-32"
+  },
+  {
+   "uni": "Uşak Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://issagligi.usak.edu.tr/kadro/akademik"
+  },
+  {
+   "uni": "Sinop Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://unis.sinop.edu.tr/birim/kadro/is-sagligi-ve-guvenligi/id=2_CJW_28"
+  },
+  {
+   "uni": "Gümüşhane Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://sbf.gumushane.edu.tr/sayfa/akademik-personel"
+  },
+  {
+   "uni": "Gümüşhane Üniversitesi",
+   "birim": "Lisansüstü Eğitim Enstitüsü",
+   "bolum": "İş Sağlığı ve Güvenliği ABD",
+   "url": "https://isgabd.gumushane.edu.tr/sayfa/akademik-personel"
+  },
+  {
+   "uni": "Bingöl Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://sbf.bingol.edu.tr/bolumler_/is-sagligi-ve-guvenligi/akademik-personel/"
+  },
+  {
+   "uni": "Siirt Üniversitesi",
+   "birim": "Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://isg.siirt.edu.tr/tr/icerik/akademik-personel"
+  },
+  {
+   "uni": "Sağlık Bilimleri Üniversitesi",
+   "birim": "Hamidiye Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği · İş Sağlığı ABD",
+   "url": "https://sbf.sbu.edu.tr/akademik/is-sagligi-ve-guvenligi-bolumu/akademik/anabilim-dallari/is-sagligi-abd"
+  },
+  {
+   "uni": "Sağlık Bilimleri Üniversitesi",
+   "birim": "Hamidiye Sağlık Bilimleri Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği · İş Güvenliği ABD",
+   "url": "https://sbf.sbu.edu.tr/akademik/is-sagligi-ve-guvenligi-bolumu/akademik/anabilim-dallari/is-guvenligi-abd"
+  },
+  {
+   "uni": "Gazi Üniversitesi",
+   "birim": "Sağlık Bilimleri Enstitüsü",
+   "bolum": "İş Sağlığı ve Güvenliği ABD",
+   "url": "https://obs.gazi.edu.tr/oibs/bologna/progAcademicStaff.aspx?lang=tr&curSunit=853434336"
+  },
+  {
+   "uni": "Çanakkale Onsekiz Mart Üniversitesi",
+   "birim": "Çan Uygulamalı Bilimler Fakültesi",
+   "bolum": "İş Sağlığı ve Güvenliği",
+   "url": "https://cubyo.comu.edu.tr/personel-r4.html"
+  }
+ ]
+}

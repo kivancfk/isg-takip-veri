@@ -1,0 +1,63 @@
+name: Günlük tarama
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # 05:17 Türkiye saati; sabah görevi 06:47'de okur
+  workflow_dispatch: {}
+  push:                    # kod ya da hedef listesi değişince hemen bir tur çalışsın
+    branches: [main]
+    paths: ["scraper/**", "targets.json", ".github/workflows/**", "requirements.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tara
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Kurulum
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: ilan.gov.tr akademik ilanlar
+        id: ilan
+        continue-on-error: true
+        working-directory: scraper
+        run: python ilan_gov.py
+
+      - name: Kadro sayfaları
+        id: kadro
+        continue-on-error: true
+        working-directory: scraper
+        run: python kadro.py
+
+      - name: Sonuçları kaydet
+        run: |
+          git config user.name "isg-tarama-bot"
+          git config user.email "isg-tarama-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+          else
+            git commit -m "Tarama $(TZ=Europe/Istanbul date +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Adım başarısızsa işi kırmızı göster
+        if: steps.ilan.outcome == 'failure' || steps.kadro.outcome == 'failure'
+        run: |
+          echo "ilan: ${{ steps.ilan.outcome }}, kadro: ${{ steps.kadro.outcome }}"
+          exit 1
