@@ -1,0 +1,1211 @@
+{
+ "guncelleme": "2026-12-09T09:32:02+03:00",
+ "universiteler": [
+  {
+   "uni": "Doğu Akdeniz Üniversitesi",
+   "site": "https://www.emu.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://www.emu.edu.tr/academic-job-opportunities",
+     "http": 200,
+     "baslik": "Academic Job Opportunities | Eastern Mediterranean University Cyprus",
+     "metin": "Skip to content\nAcademics\n›\nAcademic Job Opportunities\nAcademic Job Opportunities\nFull-Time Academic Job Opportunities\nPart-Time Academic Job Opportunities\nEMU TV\nCampus Map\n0.0061\nHome\nAbout EMU\nProspective Students\nAcademics\nPrograms\nCampus\nContact\nApply\nNews\nAnnouncements\nEvents\nStudents\nAlumni\nFamily\nLast Week in EMU\nNewsletter\nArchive\nOnline Services\nSearch\nRSS\nFaculties\nSchools\nForeign Languages and English Preparatory School\nResearch\nAcademic Calendar\nBoards\nAcademic Administration\nOpenCourseWare\nIndividual and Corporate Development\nStaff Search\nAcademic Job Opportunities\nEastern Mediterranean University\n99628, Famagusta, North Cyprus\nvia Mersin 10, Türkiye\nTel: +90 392 630 11 11\nE-mail: info@emu.edu.tr\nPrivacy Policy\nTerms of Service",
+     "linkler": [
+      {
+       "t": "tr",
+       "h": "https://www.emu.edu.tr/tr/akademik/akademik-is-ilanlari/1237"
+      },
+      {
+       "t": "Announcements",
+       "h": "https://www.emu.edu.tr/en/announcements/1208"
+      },
+      {
+       "t": "Academics",
+       "h": "https://www.emu.edu.tr/en/academics/601"
+      },
+      {
+       "t": "Faculties",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/639"
+      },
+      {
+       "t": "Schools",
+       "h": "https://www.emu.edu.tr/en/academics/schools/644"
+      },
+      {
+       "t": "Foreign Languages and English Preparatory School",
+       "h": "https://www.emu.edu.tr/en/academics/foreign-languages-and-english-preparatory-school/648"
+      },
+      {
+       "t": "Research",
+       "h": "https://www.emu.edu.tr/en/academics/research/640"
+      },
+      {
+       "t": "Academic Calendar",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/1336"
+      },
+      {
+       "t": "Boards",
+       "h": "https://www.emu.edu.tr/en/academics/boards/1203"
+      },
+      {
+       "t": "Academic Administration",
+       "h": "https://www.emu.edu.tr/en/academics/academic-administration/650"
+      },
+      {
+       "t": "OpenCourseWare",
+       "h": "https://www.emu.edu.tr/en/academics/opencourseware/1332"
+      },
+      {
+       "t": "Individual and Corporate Development",
+       "h": "https://www.emu.edu.tr/en/academics/individual-and-corporate-development/1839"
+      },
+      {
+       "t": "Staff Search",
+       "h": "https://www.emu.edu.tr/en/academics/staff-search/651"
+      },
+      {
+       "t": "Academic Job Opportunities",
+       "h": "https://www.emu.edu.tr/en/academics/academic-job-opportunities/1237"
+      },
+      {
+       "t": "Architecture",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-architecture/704"
+      },
+      {
+       "t": "Arts & Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-arts-sciences/702"
+      },
+      {
+       "t": "Business & Economics",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-business-economics/700"
+      },
+      {
+       "t": "Communication and Media Studies",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-communication-and-media-studies/705"
+      },
+      {
+       "t": "Computer and Information Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-computer-and-information-sciences/1812"
+      },
+      {
+       "t": "Dentistry",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-dentistry/1537"
+      },
+      {
+       "t": "Education",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-education/706"
+      },
+      {
+       "t": "Engineering",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-engineering/701"
+      },
+      {
+       "t": "Health Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-health-sciences/707"
+      },
+      {
+       "t": "Law",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-law/703"
+      },
+      {
+       "t": "Medicine",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-medicine/709"
+      },
+      {
+       "t": "Pharmacy",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-pharmacy/708"
+      },
+      {
+       "t": "Tourism",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-tourism/710"
+      },
+      {
+       "t": "Computing and Technology",
+       "h": "https://www.emu.edu.tr/en/academics/schools/computing-and-technology/646"
+      },
+      {
+       "t": "Health Services",
+       "h": "https://www.emu.edu.tr/en/academics/schools/health-services/712"
+      },
+      {
+       "t": "Information Technologies",
+       "h": "https://www.emu.edu.tr/en/academics/schools/information-technologies/1836"
+      },
+      {
+       "t": "Tourism and Hospitality Management",
+       "h": "https://www.emu.edu.tr/en/academics/schools/tourism-and-hospitality-management/711"
+      },
+      {
+       "t": "Graduate Studies and Research",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-graduate-studies-and-research/641"
+      },
+      {
+       "t": "Library",
+       "h": "https://www.emu.edu.tr/en/academics/research/library/1250"
+      },
+      {
+       "t": "Advanced Technology and Research and Development",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-advanced-technology-and-research-and-development/642"
+      },
+      {
+       "t": "Distance Education",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-distance-education/643"
+      },
+      {
+       "t": "Open Journal Systems (OJS)",
+       "h": "https://www.emu.edu.tr/en/academics/research/open-journal-systems-ojs/1646"
+      },
+      {
+       "t": "Research Centers",
+       "h": "https://www.emu.edu.tr/en/academics/research/research-centers/766"
+      },
+      {
+       "t": "Institutional Repository (i-REP)",
+       "h": "https://www.emu.edu.tr/en/academics/research/institutional-repository-i-rep/768"
+      },
+      {
+       "t": "Academic Calendar 2026-2027",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/academic-calendar-2026-2027/1843"
+      },
+      {
+       "t": "Academic Calendar 2025-2026",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/academic-calendar-2025-2026/1805"
+      }
+     ]
+    },
+    {
+     "url": "https://www.emu.edu.tr/en/academics/academic-job-opportunities/full-time-academic-job-opportunities/1684",
+     "http": 200,
+     "baslik": "Full-Time Academic Job Opportunities | Eastern Mediterranean University Cyprus",
+     "metin": "Skip to content\nAcademics\n›\nAcademic Job Opportunities\n›\nFull-Time Academic Job Opportunities\nFull-Time Academic Job Opportunities\nThere are currently no open vacancies.\nContact\nTel: +90 392 630 2660\nFax: +90 392 365 3641\nE-mail: personel@emu.edu.tr\nWeb: http://hr.emu.edu.tr\nEMU TV\nCampus Map\n0.0040\nHome\nAbout EMU\nProspective Students\nAcademics\nPrograms\nCampus\nContact\nApply\nNews\nAnnouncements\nEvents\nStudents\nAlumni\nFamily\nLast Week in EMU\nNewsletter\nArchive\nOnline Services\nSearch\nRSS\nFaculties\nSchools\nForeign Languages and English Preparatory School\nResearch\nAcademic Calendar\nBoards\nAcademic Administration\nOpenCourseWare\nIndividual and Corporate Development\nStaff Search\nAcademic Job Opportunities\nEastern Mediterranean University\n99628, Famagusta, North Cyprus\nvia Mersin 10, Türkiye\nTel: +90 392 630 11 11\nE-mail: info@emu.edu.tr\nPrivacy Policy\nTerms of Service",
+     "linkler": [
+      {
+       "t": "tr",
+       "h": "https://www.emu.edu.tr/tr/akademik/akademik-is-ilanlari/tam-zamanli-akademik-is-ilanlari/1684"
+      },
+      {
+       "t": "Announcements",
+       "h": "https://www.emu.edu.tr/en/announcements/1208"
+      },
+      {
+       "t": "Academics",
+       "h": "https://www.emu.edu.tr/en/academics/601"
+      },
+      {
+       "t": "Faculties",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/639"
+      },
+      {
+       "t": "Schools",
+       "h": "https://www.emu.edu.tr/en/academics/schools/644"
+      },
+      {
+       "t": "Foreign Languages and English Preparatory School",
+       "h": "https://www.emu.edu.tr/en/academics/foreign-languages-and-english-preparatory-school/648"
+      },
+      {
+       "t": "Research",
+       "h": "https://www.emu.edu.tr/en/academics/research/640"
+      },
+      {
+       "t": "Academic Calendar",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/1336"
+      },
+      {
+       "t": "Boards",
+       "h": "https://www.emu.edu.tr/en/academics/boards/1203"
+      },
+      {
+       "t": "Academic Administration",
+       "h": "https://www.emu.edu.tr/en/academics/academic-administration/650"
+      },
+      {
+       "t": "OpenCourseWare",
+       "h": "https://www.emu.edu.tr/en/academics/opencourseware/1332"
+      },
+      {
+       "t": "Individual and Corporate Development",
+       "h": "https://www.emu.edu.tr/en/academics/individual-and-corporate-development/1839"
+      },
+      {
+       "t": "Staff Search",
+       "h": "https://www.emu.edu.tr/en/academics/staff-search/651"
+      },
+      {
+       "t": "Academic Job Opportunities",
+       "h": "https://www.emu.edu.tr/en/academics/academic-job-opportunities/1237"
+      },
+      {
+       "t": "Architecture",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-architecture/704"
+      },
+      {
+       "t": "Arts & Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-arts-sciences/702"
+      },
+      {
+       "t": "Business & Economics",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-business-economics/700"
+      },
+      {
+       "t": "Communication and Media Studies",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-communication-and-media-studies/705"
+      },
+      {
+       "t": "Computer and Information Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-computer-and-information-sciences/1812"
+      },
+      {
+       "t": "Dentistry",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-dentistry/1537"
+      },
+      {
+       "t": "Education",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-education/706"
+      },
+      {
+       "t": "Engineering",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-engineering/701"
+      },
+      {
+       "t": "Health Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-health-sciences/707"
+      },
+      {
+       "t": "Law",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-law/703"
+      },
+      {
+       "t": "Medicine",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-medicine/709"
+      },
+      {
+       "t": "Pharmacy",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-pharmacy/708"
+      },
+      {
+       "t": "Tourism",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-tourism/710"
+      },
+      {
+       "t": "Computing and Technology",
+       "h": "https://www.emu.edu.tr/en/academics/schools/computing-and-technology/646"
+      },
+      {
+       "t": "Health Services",
+       "h": "https://www.emu.edu.tr/en/academics/schools/health-services/712"
+      },
+      {
+       "t": "Information Technologies",
+       "h": "https://www.emu.edu.tr/en/academics/schools/information-technologies/1836"
+      },
+      {
+       "t": "Tourism and Hospitality Management",
+       "h": "https://www.emu.edu.tr/en/academics/schools/tourism-and-hospitality-management/711"
+      },
+      {
+       "t": "Graduate Studies and Research",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-graduate-studies-and-research/641"
+      },
+      {
+       "t": "Library",
+       "h": "https://www.emu.edu.tr/en/academics/research/library/1250"
+      },
+      {
+       "t": "Advanced Technology and Research and Development",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-advanced-technology-and-research-and-development/642"
+      },
+      {
+       "t": "Distance Education",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-distance-education/643"
+      },
+      {
+       "t": "Open Journal Systems (OJS)",
+       "h": "https://www.emu.edu.tr/en/academics/research/open-journal-systems-ojs/1646"
+      },
+      {
+       "t": "Research Centers",
+       "h": "https://www.emu.edu.tr/en/academics/research/research-centers/766"
+      },
+      {
+       "t": "Institutional Repository (i-REP)",
+       "h": "https://www.emu.edu.tr/en/academics/research/institutional-repository-i-rep/768"
+      },
+      {
+       "t": "Academic Calendar 2026-2027",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/academic-calendar-2026-2027/1843"
+      },
+      {
+       "t": "Academic Calendar 2025-2026",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/academic-calendar-2025-2026/1805"
+      }
+     ]
+    },
+    {
+     "url": "https://www.emu.edu.tr/en/academics/academic-job-opportunities/part-time-academic-job-opportunities/1685",
+     "http": 200,
+     "baslik": "Part-Time Academic Job Opportunities | Eastern Mediterranean University Cyprus",
+     "metin": "Skip to content\nAcademics\n›\nAcademic Job Opportunities\n›\nPart-Time Academic Job Opportunities\nPart-Time Academic Job Opportunities\nThere are currently no open vacancies.\nContact\nTel: +90 392 630 2660\nFax: +90 392 365 3641\nE-mail: personel@emu.edu.tr\nWeb: http://hr.emu.edu.tr\nEMU TV\nCampus Map\n0.0971\nHome\nAbout EMU\nProspective Students\nAcademics\nPrograms\nCampus\nContact\nApply\nNews\nAnnouncements\nEvents\nStudents\nAlumni\nFamily\nLast Week in EMU\nNewsletter\nArchive\nOnline Services\nSearch\nRSS\nFaculties\nSchools\nForeign Languages and English Preparatory School\nResearch\nAcademic Calendar\nBoards\nAcademic Administration\nOpenCourseWare\nIndividual and Corporate Development\nStaff Search\nAcademic Job Opportunities\nEastern Mediterranean University\n99628, Famagusta, North Cyprus\nvia Mersin 10, Türkiye\nTel: +90 392 630 11 11\nE-mail: info@emu.edu.tr\nPrivacy Policy\nTerms of Service",
+     "linkler": [
+      {
+       "t": "tr",
+       "h": "https://www.emu.edu.tr/tr/akademik/akademik-is-ilanlari/yari-zamanli-akademik-is-ilanlari/1685"
+      },
+      {
+       "t": "Announcements",
+       "h": "https://www.emu.edu.tr/en/announcements/1208"
+      },
+      {
+       "t": "Academics",
+       "h": "https://www.emu.edu.tr/en/academics/601"
+      },
+      {
+       "t": "Faculties",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/639"
+      },
+      {
+       "t": "Schools",
+       "h": "https://www.emu.edu.tr/en/academics/schools/644"
+      },
+      {
+       "t": "Foreign Languages and English Preparatory School",
+       "h": "https://www.emu.edu.tr/en/academics/foreign-languages-and-english-preparatory-school/648"
+      },
+      {
+       "t": "Research",
+       "h": "https://www.emu.edu.tr/en/academics/research/640"
+      },
+      {
+       "t": "Academic Calendar",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/1336"
+      },
+      {
+       "t": "Boards",
+       "h": "https://www.emu.edu.tr/en/academics/boards/1203"
+      },
+      {
+       "t": "Academic Administration",
+       "h": "https://www.emu.edu.tr/en/academics/academic-administration/650"
+      },
+      {
+       "t": "OpenCourseWare",
+       "h": "https://www.emu.edu.tr/en/academics/opencourseware/1332"
+      },
+      {
+       "t": "Individual and Corporate Development",
+       "h": "https://www.emu.edu.tr/en/academics/individual-and-corporate-development/1839"
+      },
+      {
+       "t": "Staff Search",
+       "h": "https://www.emu.edu.tr/en/academics/staff-search/651"
+      },
+      {
+       "t": "Academic Job Opportunities",
+       "h": "https://www.emu.edu.tr/en/academics/academic-job-opportunities/1237"
+      },
+      {
+       "t": "Architecture",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-architecture/704"
+      },
+      {
+       "t": "Arts & Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-arts-sciences/702"
+      },
+      {
+       "t": "Business & Economics",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-business-economics/700"
+      },
+      {
+       "t": "Communication and Media Studies",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-communication-and-media-studies/705"
+      },
+      {
+       "t": "Computer and Information Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-computer-and-information-sciences/1812"
+      },
+      {
+       "t": "Dentistry",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-dentistry/1537"
+      },
+      {
+       "t": "Education",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-education/706"
+      },
+      {
+       "t": "Engineering",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-engineering/701"
+      },
+      {
+       "t": "Health Sciences",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-health-sciences/707"
+      },
+      {
+       "t": "Law",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-law/703"
+      },
+      {
+       "t": "Medicine",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-medicine/709"
+      },
+      {
+       "t": "Pharmacy",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-pharmacy/708"
+      },
+      {
+       "t": "Tourism",
+       "h": "https://www.emu.edu.tr/en/academics/faculties/faculty-of-tourism/710"
+      },
+      {
+       "t": "Computing and Technology",
+       "h": "https://www.emu.edu.tr/en/academics/schools/computing-and-technology/646"
+      },
+      {
+       "t": "Health Services",
+       "h": "https://www.emu.edu.tr/en/academics/schools/health-services/712"
+      },
+      {
+       "t": "Information Technologies",
+       "h": "https://www.emu.edu.tr/en/academics/schools/information-technologies/1836"
+      },
+      {
+       "t": "Tourism and Hospitality Management",
+       "h": "https://www.emu.edu.tr/en/academics/schools/tourism-and-hospitality-management/711"
+      },
+      {
+       "t": "Graduate Studies and Research",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-graduate-studies-and-research/641"
+      },
+      {
+       "t": "Library",
+       "h": "https://www.emu.edu.tr/en/academics/research/library/1250"
+      },
+      {
+       "t": "Advanced Technology and Research and Development",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-advanced-technology-and-research-and-development/642"
+      },
+      {
+       "t": "Distance Education",
+       "h": "https://www.emu.edu.tr/en/academics/research/institute-of-distance-education/643"
+      },
+      {
+       "t": "Open Journal Systems (OJS)",
+       "h": "https://www.emu.edu.tr/en/academics/research/open-journal-systems-ojs/1646"
+      },
+      {
+       "t": "Research Centers",
+       "h": "https://www.emu.edu.tr/en/academics/research/research-centers/766"
+      },
+      {
+       "t": "Institutional Repository (i-REP)",
+       "h": "https://www.emu.edu.tr/en/academics/research/institutional-repository-i-rep/768"
+      },
+      {
+       "t": "Academic Calendar 2026-2027",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/academic-calendar-2026-2027/1843"
+      },
+      {
+       "t": "Academic Calendar 2025-2026",
+       "h": "https://www.emu.edu.tr/en/academics/calendar/academic-calendar-2025-2026/1805"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:26:04+03:00"
+  },
+  {
+   "uni": "Girne Amerikan Üniversitesi",
+   "site": "https://www.gau.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:26:12+03:00"
+  },
+  {
+   "uni": "Yakın Doğu Üniversitesi",
+   "site": "https://neu.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:26:18+03:00"
+  },
+  {
+   "uni": "Lefke Avrupa Üniversitesi",
+   "site": "https://www.eul.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.eul.edu.tr/\", waiting until \"domcontentloaded\"\n",
+   "alindi": "2026-12-09T09:27:06+03:00"
+  },
+  {
+   "uni": "Uluslararası Kıbrıs Üniversitesi",
+   "site": "https://www.ciu.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://ciu.edu.tr/tr/kariyer",
+     "http": 200,
+     "baslik": "Kariyer | UKÜ",
+     "metin": "SAYFA YOLU\nAnasayfa\nKariyer\nİNSAN KAYNAKLARI\nUluslararası Kıbrıs Üniversitesi İnsan Kaynakları Müdürlüğü, sürekli gelişen ve büyüyen üniversitemize, hedefleri ve kurumsal stratejik misyonuna ulaşabilmesi için mevcut kaliteli işgücüne sahip, alanında uzman, işe uygun, yönetsel ve akademik insan gücü alımını gerçekleştirir. İnsan gücünün üniversite bünyesinde çalışan memnuniyetini yüksek tutmasına imkân sağlamak amacı ile her türlü çağdaş insan kaynakları uygulamasını yürütür.\nSAĞLADIKLARI HİZMETLER\nÇalışanların verimini, buna bağlı olarak motivasyonu yükseltecek ortamın yaratılması ve bu ortamın korunup geliştirilmesi için yönetsel personelin hizmet içi eğitim programlarının planlanması ve eğitim planının hazırlanması; bu doğrultuda personelin eğitim ihtiyacının belirlenerek gerekli eğitimlerin alınmasını sağlar.\nÇALIŞMA ALANLARI\nÜniversiteye gelen başvuruların değerlendirilmesi ve arşivlenmesi işlevlerine paralel olarak, üniversitenin akademik ve yönetsel personel ihtiyacı doğrultusunda münhale çıkar. İstihdam yönetmeliğine bağlı olarak mülakat düzenler ve istihdam sağlar. Personelinin özlük işleri, sözleşme, muhaceret, izin, rapor veya ücretsiz izin taleplerini değerlendirir ve takibini yürütür.\nİŞ BAŞVURUSU\nUluslararası Kıbrıs Üniversitesi İnsan Kaynakları, nitelikli insan kaynaklarını çekmek amacıyla kurumun ilkelerine uygun olarak tüm işe alım süreçlerinde öncü rol oynayan, tüm akademik ve idari birimlerin stratejik iş ortağıdır. Akademik ve idari iş başvuruları İnsan Kaynakları sistemi üzerinden kabul edilmektedir. Sistemdeki başvuru formunu doldurarak açık pozisyonlara başvuruda bulunabilirsiniz.\nBaşvurmak için tıklayınız\nAÇIK POZİSYONLAR\nŞu an için açık pozisyon bulunmamaktadır.\nİLETİŞİM\nİnsan Kaynakları Müdürlüğü\nRektörlük\nTel: +90 (392) 671 1111 Dahili: 2028 / 2049\nE-posta: hrm@ciu.edu.tr",
+     "linkler": [
+      {
+       "t": "Akademik",
+       "h": "https://ciu.edu.tr/tr/akademik"
+      },
+      {
+       "t": "Akademik Yazma Destek Merkezi",
+       "h": "https://ciu.edu.tr/tr/ogrenci-yasami/kampus-hizmetleri/akademik-yazma-destek-merkezi"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://ciu.edu.tr/tr/akademik/akademik-takvim"
+      }
+     ]
+    },
+    {
+     "url": "https://ciu.edu.tr/tr/programlar/lisans/psikoloji",
+     "http": 200,
+     "baslik": "Psikoloji | UKÜ",
+     "metin": "SAYFA YOLU\nAnasayfa\nProgramlar\nLisans\nPsikoloji\nFen- Edebiyat Fakültesi\nPsikoloji\nSÜRE 4 YIL\nBaşvur\nHakkında\nMüfredat\nKabul Koşulları\nÜcret & Burslar\nÖğrenim Çıktıları\nBÖLÜM HAKKINDA\nPsikoloji Bölümü 2010 yılında Fen-Edebiyat Fakültesinin çatısı altında kurulmuştur. İlk üç yıl içinde, lisans programı sadece İngilizce olarak sürdürülmüş, 2013 yılında ise Türkçe akademik programıyla, hızla büyüyen ve bu alanda çalışmayı tercih eden psikolog adaylarını eğitmeye başlamıştır. Psikoloji lisans programının amacı; genel psikoloji, sosyal psikoloji, gelişim psikolojisi, deneysel psikoloji, endüstriyel psikoloji, bilişsel psikoloji ve klinik psikoloji gibi psikolojinin alt alanlarıyla ilgili temel psikoloji bilgilerini vermeyi, bilimsel düşünme becerisi kazandırmayı, akademik araştırma tekniklerini öğretmeyi, mesleki etik ilkelere bağlı kalarak uygulama alanlarında öz saygısı ve iletişim becerileri gelişmiş psikologlar yetiştirmeyi hedeflemektedir. Etik değerlere bağlı, güncel bilimsel gelişmeleri takip eden, uluslararası literatüre katkı sunmayı hedefleyen alanında uzman öğretim elemanlarını barındıran UKÜ Psikoloji Bölümü, lisans ve yüksek lisans programları ile öğrencilerini en güncel bilgilere sahip olabilecek mezunlar yetiştirmeyi amaçlamaktadır.\nAKREDİTASYONLAR\nPsikoloji Programı akreditasyonda yenilikçi ve sürekli gelişimi ile alanında öncü bir akreditasyon kuruluşu olan Fen, Edebiyat, Fen-Edebiyat, Dil ve Tarih-Coğrafya Fakülteleri Öğretim Programlarını Değerlendirme ve Akreditasyon Derneği (FEDEK) tarafından, 24 Şubat 2018'ten itibaren akredite edilmiştir.\nSürekli değişen ve gelişen Psikoloji Bölümü 6 Aralık 2017 tarihinde FEDEK akreditasyon kurulunun yaptığı incelemeler sonucunda 5 yıl süresince akredite edilmiştir. UKÜ Psikoloji bölümü, KKTC üniversiteleri arasında bu akreditasyona sahip tek bölüm olup, Türkiye sınırları içerisindeki, bu akreditasyona sahip sadece birkaç bölüm ile bu gururu paylaşmaktadır.\nEĞİTİM OLANAKLARI\nPsikoloji Bölümü, yüksek kaliteli araştırma, öğretim ve hizmet aracılığıyla psikoloji bilimini ilerletmek için çalışmaktadır. UKÜ Psikoloji Bölümünde alanında yetkin olan öğretim üyelerini barındırmaktadır. Teorik derslerin yanı sıra Nöropsikoloji Laboratuvarı ve Klinik Psikoloji Eğitim ve Araştırma Laboratuvarında uygulamalı olarak eğitim verilir.\nUKÜ Nöropsikoloji Laboratuvarı, KKTC’deki ilk ve halen tek nöropsikoloji laboratuvarı olma özelliğini taşıyıp, nörospikolojik test bataryalarından, EEG’ye kadar birçok nöropsikoloji değerlendirme aracına sahiptir ve tam donanımlı şekilde halka ve öğrencilere hizmet vermektedir. UKÜ Psikoloji Kulübü ve Türk Psikoloji Öğrencileri Çalışma Grubu ortak çalışmalarıyla öğrencilerin akademik ve sosyal gelişimlerine katkı sağlayacak etkinlikler düzenlemektedir. UKÜ Psikoloji Bölümü uluslararası bir bölüm olduğu için birçok yabancı psikoloji öğrencisine ev sahipliği yaparak kültürel anlamda zengin bir ortam sunmaktadır. Bunun yanında UKÜ kütüphanesinin sunduğu elektronik veri tabanlarına erişim hizmeti, öğrencilerin akademik çalışmalarına katkı sağlamaktadır.\nKARİYER ALANLARI\nPsikoloji mezunları insanın olduğu her çalışma alanında görev alabilirler. Psikologlar; Sağlık Bakanlığı’na bağlı olarak devlet hastaneleri ya da araştırma hastanelerinde, özel eğitim ve rehabilitasyon merkezlerinde, özel danışmanlık merkezlerinde, toplum ruh sağlığı merkezlerinde, Adalet Bakanlığı’na bağlı olarak adliyelerde, cezaevlerinde, Aile ve Sosyal Politikalar Bakanlığı’na bağlı olarak çocuk esirgeme kurumlarında, huzurevlerinde, kadın sığınma evlerinde psikolog olarak çalışabildikleri gibi ayrıca kreş, ana sınıfı, dershaneler ve özel okullarda psikolojik danışman ya da psikolog olarak görev alabilirler. Yüksek lisans ve doktora yaptıktan sonra psikolojinin alt dallarından birinde uzmanlık alıp çeşitli akademik kurumlarda araştırma görevlisi ya da öğretim görevlisi olabilirler. Ayrıca lisans mezunu psikologlar olarak araştırma şirketlerinde, reklamcılık sektöründe, şirketlerin halkla ilişkiler birimlerinde ya da insan kaynakları bölümlerinde çalışabilirler.\nİLETİŞİM\nFen-Edebiyat Fakültesi\nEğitim ve İnsani Bilimler Merkezi, EH113\nTel: +90 392 671 1111 Dahili: 2601\nFakülte E-posta: secretary-fas@ciu.edu.tr",
+     "linkler": [
+      {
+       "t": "Akademik",
+       "h": "https://ciu.edu.tr/tr/akademik"
+      },
+      {
+       "t": "Akademik Yazma Destek Merkezi",
+       "h": "https://ciu.edu.tr/tr/ogrenci-yasami/kampus-hizmetleri/akademik-yazma-destek-merkezi"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://ciu.edu.tr/tr/akademik/akademik-takvim"
+      }
+     ]
+    },
+    {
+     "url": "https://ciu.edu.tr/tr/programlar/lisans/eczacilik-mpharm",
+     "http": 200,
+     "baslik": "Eczacılık (MPharm) | UKÜ",
+     "metin": "SAYFA YOLU\nAnasayfa\nProgramlar\nLisans\nEczacılık (MPharm)\nEczacılık Fakültesi\nEczacılık (MPharm)\nSÜRE 5 YIL\nBaşvur\nHakkında\nMüfredat\nKabul Koşulları\nÜcret & Burslar\nPROGRAM HAKKINDA\nUluslararası Kıbrıs Üniversitesi (UKÜ) Eczacılık Fakültesi’nin Eczacılık Programı mezunlarına Eczacı unvanı verilmektedir. Bilim ve Teknoloji Merkezi binasında yer alan fakülte, ileri teknoloji donanımına sahip laboratuvarları ile hem teorik hem de pratik çalışmalarını yürütür. Nitelikli akademik kadrosu ile ingilizce eğitim veren programdan mezun olan eczacılar, bilimsel gelişmeleri takip ederek, meslek etiğine ve evrensel bakış açısına sahip eczacılar olarak mesleklerini icra etmektedirler.\nEĞİTİM OLANAKLARI\nUKÜ Eczacılık Fakültesi, teorik ve uygulama dersleri son teknoloji ekipmanlar ile donatılmış derslik ve laboratuvarlarda yapılır. İtalya’daki University of Rome Tor Vergata Eczacılık Fakültesi ile yapılan anlaşma kapsamında çift diploma uygulaması 2017-2018 eğitim-öğretim yılından itibaren yürürlüğe girmiş ve bu program kapsamında, öğrenciler UKÜ Eczacılık Fakültesi’nde ilk 3 yılı kapsayan eğitim-öğretiminin ardından, sonraki 2 yıllık eğitimlerini ise University of Rome Tor Vergata’nın Roma’daki kampüsünde tamamlayabilirler. Eczacılık programlarında eğitim ingilizce olarak verilmektedir. Bu sayede mezun olan öğrenciler uluslararası bakış açısına ve dünyanın her yerinde çalışma imkanına sahip eczacılar olarak yetişmektedirler. Bilimsel gelişmeleri yakından takip edip, bu ışıkta eğitime devam eden fakülteden mezun olan eczacıların hasta sağlık ve çıkarını önde tutan, etik değerlere sahip, bilim ile iç içe mesleğini yürüten eczacılar olarak mesleklerini icra etmektedirler.\nAKREDİTASYONLARI VE ÜYELİKLERİ\nEczacılık programı, hem akademik hem de sosyal alanlarda çeşitli organizasyonlara üyedir. Bunların başında Avrupa Eczacılık Öğrencileri Birliği’ne ait karar merciinde bütün Kıbrıs’ı temsilen tek oy verme yetkisi ile CIUPSA öğrenci örgütü bulunmaktadır. Programın ulusal ve uluslararası tanınırlığı Nijerya Eczacılık Konseyi tarafından akredite edilmesi ile taçlandırılmıştır. Program ayrıca uluslararası kalite güvence standartları Sağlık ve Sosyal Bilimler Akreditasyon Kuruluşu (AHPGS) tarafından değerlendirilerek, 30 Haziran 2022 tarihinde akredite edilmiştir.\nKARİYER ALANLARI\nEczacılık Fakültesi mezunlarının sağlık sektöründeki rolü çok geniş eczane eczacılığından, kamu eczacılığına, sağlık bakanlıklarının ilgili birimlerinden, ilaç sanayisine kadar birçok alanda çalışabilirler. Ayrıca, Ar-Ge laboratuvarlarında, kalite kontrol birimleri ve kozmetik sanayisinde de görev alabilirler. Akademik alanda ilerlemek isteyen mezunlar yüksek lisans ve doktora programlarıyla eğitimlerine devam edebilir ve üniversitelerde görev alabilirler.\nİLETİŞİM\nEczacılık Fakültesi\nBilim ve Teknoloji Merkezi, ST252\nTel: +90 392 671 1111 Dahili: 2651\nFakülte E-posta: secretary-phm@ciu.edu.tr\nDekan: Prof. Dr. Mustafa Aslan\nDekan E-posta: maslan@ciu.edu.tr\nİLGİLİ PROGRAMLAR\nECZACILIK (PHARMD)\nUKÜ'de Eczacılık (PharmD) eğitimi alarak eczacılık bilimleri, klinik uygulama ve sağlık hizmetleri alanlarında uzmanlaşın. Eczacılık alanında ödüllendirici bir kariyere hazırlanın.",
+     "linkler": [
+      {
+       "t": "Akademik",
+       "h": "https://ciu.edu.tr/tr/akademik"
+      },
+      {
+       "t": "Akademik Yazma Destek Merkezi",
+       "h": "https://ciu.edu.tr/tr/ogrenci-yasami/kampus-hizmetleri/akademik-yazma-destek-merkezi"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://ciu.edu.tr/tr/akademik/akademik-takvim"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:27:33+03:00"
+  },
+  {
+   "uni": "Akdeniz Karpaz Üniversitesi",
+   "site": "https://akun.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://akun.edu.tr/category/munhal/",
+     "http": 200,
+     "baslik": "Münhal | Akdeniz Karpaz Üniversitesi",
+     "metin": "Akademik Personel Alımı\nAkdeniz Karpaz Üniversitesi, akademik kadrosunu güçlendirmek ve eğitim-öğretim faaliyetlerini geliştirmek amacıyla Havacılık ve Hukuk Fakültelerinde tam zamanlı görev yapmak üzere akademik personel istihdam edecektir. Üniversitemizin ilgili fakültelerinde görevlendirilmek üzere, alanında uzman, akademik yetkinliğe sahip ve aşağıda belirtilen unvanlardan birini taşıyan...\nKasım 10, 2026\nRead more\nAkademik Münhal\nHavacılık Fakültesi ve İşletme Fakültesi bünyesinde görevlendirilmek üzere farklı akademik unvanlarda öğretim üyeleri alınacaktır. ✅ Profesör✅ Doçent✅ Doktor Öğretim Üyesi✅ Dr. Başvurular şahsen veya e-posta yoluyla yapılmaktadır. 📧 hr@akun.edu.tr Bilimin, araştırmanın ve nitelikli eğitimin bir parçası olmak için sizi Akdeniz...\nTemmuz 24, 2026\nRead more\nİdari Personel Alımı\nÜniversitemiz bünyesinde faaliyet gösteren Öğrenci İşleri Ofisi’nde, özellikle uluslararası öğrencilere yönelik süreçlerin etkin ve düzenli şekilde yürütülmesini sağlayacak ekip arkadaşı arıyoruz. Bu pozisyonda görev alacak aday, uluslararası öğrenci başvuru, kayıt, ikamet ve adaptasyon süreçlerinde aktif rol üstlenecek; aynı zamanda üniversitemizin...\nNisan 21, 2026\nRead more\nMünhal : Halkla İlişkiler ve Tanıtım Sorumlusu\nÜniversitemizde görevlendirilmek üzere “Halkla İlişkiler ve Tanıtım Sorumlusu” pozisyonu için yeni ekip arkadaşları arıyoruz. Adaylarda Aranan Nitelikler: Halkla İlişkiler, İletişim, Reklamcılık veya ilgili bölümlerden mezun olmak, Yazılı ve sözlü iletişim becerisi yüksek olmak, Etkinlik, organizasyon ve tanıtım süreçlerinde aktif rol...\nTemmuz 2, 2025\nRead more\nAkademik Münhal : İşletme Türkçe Bölümü\nÜniversitemizin İşletme Fakültesi, İşletme (Türkçe) Bölümü’ne akademik personel alımı gerçekleştirilecektir. Aranan Nitelikler: Alanında yetkin, Araştırma odaklı, Eğitim-öğretim faaliyetlerine katkı sunabilecek, Takım çalışmasına yatkın, akademik etik değerlere bağlı adaylar. Başvuru Şekli: Başvurular şahsen ya da e-posta yoluyla yapılabilir. 📧 E-posta: hr@akun.edu.tr\nHaziran 16, 2025\nRead more",
+     "linkler": [
+      {
+       "t": "Üniversitemiz",
+       "h": "https://akun.edu.tr/category/munhal/#"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://akun.edu.tr/akademik-takvim/"
+      },
+      {
+       "t": "Türkçe",
+       "h": "https://akun.edu.tr/category/munhal/"
+      },
+      {
+       "t": "Duyurular",
+       "h": "https://akun.edu.tr/category/duyurular/"
+      },
+      {
+       "t": "Akademik Personel Alımı",
+       "h": "https://akun.edu.tr/munhal/akademik-personel-alimi/"
+      },
+      {
+       "t": "Akademik Münhal",
+       "h": "https://akun.edu.tr/munhal/akademik-munhal/"
+      },
+      {
+       "t": "İdari Personel Alımı",
+       "h": "https://akun.edu.tr/munhal/idari-personel-alimi/"
+      },
+      {
+       "t": "Münhal : Halkla İlişkiler ve Tanıtım Sorumlusu",
+       "h": "https://akun.edu.tr/duyurular/munhal-halkla-iliskiler-ve-tanitim-sorumlusu/"
+      },
+      {
+       "t": "Akademik Münhal : İşletme Türkçe Bölümü",
+       "h": "https://akun.edu.tr/duyurular/akademik-munhal-isletme-turkce-bolumu/"
+      }
+     ]
+    },
+    {
+     "url": "https://akun.edu.tr/munhal/akademik-personel-alimi/",
+     "http": 200,
+     "baslik": "Akademik Personel Alımı | Akdeniz Karpaz Üniversitesi",
+     "metin": "",
+     "linkler": [
+      {
+       "t": "Üniversitemiz",
+       "h": "https://akun.edu.tr/munhal/akademik-personel-alimi/#"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://akun.edu.tr/akademik-takvim/"
+      },
+      {
+       "t": "Türkçe",
+       "h": "https://akun.edu.tr/munhal/akademik-personel-alimi/"
+      },
+      {
+       "t": "Duyurular",
+       "h": "https://akun.edu.tr/category/duyurular/"
+      },
+      {
+       "t": "Münhal",
+       "h": "https://akun.edu.tr/category/munhal/"
+      },
+      {
+       "t": "Önceki PANEL: Çatışma, Krizler ve Uluslararası Normlar – Karadeniz ve Akdeniz’de Rusya",
+       "h": "https://akun.edu.tr/duyurular/panel-catisma-krizler-ve-uluslararasi-normlar-karadeniz-ve-akdenizde-rusya/"
+      }
+     ]
+    },
+    {
+     "url": "https://akun.edu.tr/idari-birimler/insan-kaynaklari/",
+     "http": 200,
+     "baslik": "İnsan Kaynakları | Akdeniz Karpaz Üniversitesi",
+     "metin": "Genel Sekreterlik\nÖğrenci İşleri Direktörlüğü\nUluslararası Ofis Direktörlüğü\nMuhasebe ve Mali İşler Direktörlüğü\nKütüphane Direktörlüğü\nBilgi İşlem Direktörlüğü\nYazı İşleri\nTanıtım ve Halkla İlişkiler\nİnsan Kaynakları\nİnsan Kaynakları Müdürlüğü,\nÜniversitemizde görevlendirilecek tam ve yarı zamanlı öğretim elemanları ile idari, teknik ve destek personellerinin istihdam ve özlük işlerinin mevcut kanun, tüzük, yönetmelik ve uygulama esasları doğrultusunda yürütülmesini sağlamak, insan kaynakları uygulamaların bu mevzuata uygun olarak geliştirilmesine destek olmakla sorumludur.\nAçık Pozisyonlar - Münhaller\nÜniversitemizin akademik ve idari birimlerinde görevlendirilmek üzere yetkin, dinamik ve alanında uzman yeni ekip arkadaşları arıyoruz.\nGüncel açık pozisyonlar ve detaylı başvuru şartları için aşağıdaki bağlantıyı kullanarak münhaller sayfamızı ziyaret edebilirsiniz.\nMünhaller\nBirim İletişim Bilgileri",
+     "linkler": [
+      {
+       "t": "Akademik",
+       "h": "https://akun.edu.tr/idari-birimler/insan-kaynaklari/#"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://akun.edu.tr/akademik-takvim/"
+      },
+      {
+       "t": "münhaller sayfamızı",
+       "h": "https://akun.edu.tr/munhaller/"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:28:00+03:00"
+  },
+  {
+   "uni": "Girne Üniversitesi",
+   "site": "https://kyrenia.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://kyrenia.edu.tr/hakkimizda/munhal-ilanlari/",
+     "http": 200,
+     "baslik": "Münhal İlanları – Girne Üniversitesi",
+     "metin": "Münhal İlanları\nAna Sayfa\n/\nHakkımızda\n/\nMünhal İlanları\nKariyer Fırsatları\nGüncel özgeçmişinizi lütfen rektorluk@kyrenia.edu.tr   adresine gönderiniz.\nAkademik Personel Münhalleri\nTarihçe\nMisyon ve Vizyon\nStratejik Planlar\nÜniversite Yönetimi\nEtik Değerler Yönetmeliği\nAkreditasyonlar ve Kurumsal İşbirlikleri\nKalite El Kitabı\nKurallar ve Esaslar\nPaydaşlarımız\nYönetmelikler\nİdari Birimler\nMedya Merkezi\nİletişim\nMünhal İlanları\nGirne Üniversitesi Etik Kurulu\nGirne Üniversitesi Sürekli Eğitim Merkezi",
+     "linkler": [
+      {
+       "t": "tr",
+       "h": "https://kyrenia.edu.tr/hakkimizda/munhal-ilanlari/"
+      },
+      {
+       "t": "en",
+       "h": "https://kyrenia.edu.tr/about-us/job-vacancies/?lang=en"
+      },
+      {
+       "t": "Hakkımızda",
+       "h": "https://kyrenia.edu.tr/hakkimizda/munhal-ilanlari/#"
+      },
+      {
+       "t": "Fakülteler",
+       "h": "https://kyrenia.edu.tr/akademik/fakulteler/"
+      },
+      {
+       "t": "Yüksekokullar",
+       "h": "https://kyrenia.edu.tr/akademik/yuksekokullar/"
+      },
+      {
+       "t": "Müfredatlar",
+       "h": "https://kyrenia.edu.tr/akademik/mufredatlar/"
+      },
+      {
+       "t": "Meslek Yüksekokulları",
+       "h": "https://kyrenia.edu.tr/akademik/meslek-yuksekokullari/"
+      },
+      {
+       "t": "Ortak Dersler Koordinatörlüğü",
+       "h": "https://kyrenia.edu.tr/akademik/ortak-dersler-koordinatorlugu/"
+      },
+      {
+       "t": "İngilizce Hazırlık Okulu",
+       "h": "https://kyrenia.edu.tr/akademik/ingilizce-hazirlik-okulu/"
+      },
+      {
+       "t": "Lisansüstü Eğitim Enstitüsü",
+       "h": "https://kyrenia.edu.tr/akademik/lisansustu-egitim-enstitusu/"
+      },
+      {
+       "t": "Araştırma Merkezleri",
+       "h": "https://kyrenia.edu.tr/akademik/arastirma-merkezleri/"
+      },
+      {
+       "t": "Seminerler",
+       "h": "https://kyrenia.edu.tr/akademik/seminerler/"
+      },
+      {
+       "t": "60 + Tazelenme Üniversitesi",
+       "h": "https://kyrenia.edu.tr/akademik/60-tazelenme-universitesi/"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://kyrenia.edu.tr/ogrenciler/akademik-takvim/"
+      },
+      {
+       "t": "Üniversite İntibak Kurulu",
+       "h": "https://kyrenia.edu.tr/akademik/universite-intibak-kurulu/"
+      },
+      {
+       "t": "Bilimsel Araştırma Projeleri Koordinasyon Birimi",
+       "h": "https://kyrenia.edu.tr/akademik/bilimsel-arastirma-projeleri-koordinasyon-birimi/"
+      },
+      {
+       "t": "Kılavuzlar",
+       "h": "https://kyrenia.edu.tr/akademik/kilavuzlar/"
+      },
+      {
+       "t": "Akademik Dilekçe Başvurusu",
+       "h": "https://kyrenia.edu.tr/ogrenciler/akademik-dilekce-basvurusu/"
+      },
+      {
+       "t": "Enstitüler- Lisansüstü Programlar",
+       "h": "https://kyrenia.edu.tr/akademik/enstituler-lisansustu-programlar/"
+      },
+      {
+       "t": "Sürekli Eğitim Merkezi",
+       "h": "https://kyrenia.edu.tr/akademik/surekli-egitim-merkezi/"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:28:12+03:00"
+  },
+  {
+   "uni": "Kıbrıs Aydın Üniversitesi",
+   "site": "https://cau.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:28:16+03:00"
+  },
+  {
+   "uni": "Kıbrıs Amerikan Üniversitesi",
+   "site": "https://auc.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://auc.edu.tr/kariyer-merkezi/",
+     "http": 200,
+     "baslik": "Kariyer Merkezi - Kıbrıs Amerikan Üniversitesi",
+     "metin": "Kariyer Merkezi",
+     "linkler": [
+      {
+       "t": "DUYURULAR",
+       "h": "https://auc.edu.tr/duyurular/"
+      },
+      {
+       "t": "İdari Kadro",
+       "h": "https://auc.edu.tr/kurumsal/idari-kadro/"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://auc.edu.tr/akademik/akademik-takvim/"
+      },
+      {
+       "t": "Akademik",
+       "h": "https://auc.edu.tr/kariyer-merkezi/#"
+      },
+      {
+       "t": "Akademik Kadro",
+       "h": "https://auc.edu.tr/akademik-kadro/"
+      },
+      {
+       "t": "Akademik Etkinlikler",
+       "h": "https://auc.edu.tr/akademik-etkinlikler/"
+      }
+     ]
+    },
+    {
+     "url": "https://auc.edu.tr/kurumsal/insan-kaynaklari/",
+     "http": 200,
+     "baslik": "İnsan Kaynakları - Kıbrıs Amerikan Üniversitesi",
+     "metin": "İnsan Kaynakları\nMisyon\nKıbrıs Amerikan Üniversitesi’nin araştırma öncelikli bir Üniversite olarak, evrensel değerler ışığında verdiği eğitimle; alanlarında üstün nitelikli, değişime ve gelişime açık, bireyler yetiştirmek, ürettiği bilgi ve hizmeti toplum yararına sunmaktır.\nVizyon\nİlham verici bir marka olan üniversitemiz; öğrencisi, idari ve akademik personeli ve mezunu olmaktan gurur duyulan; yön veren, değişime ve gelişime liderlik eden bir üniversite olmaktadır.​\nTemel Değerler\nKıbrıs Amierkan Üniversitesi; şeffaf ve güvenebilirlik ilkesine uygun hareket eden, sürdürülebilir güçlü bir yapıya sahip, çalışanlarına karşı adil ve paydaşları arasında ayrım yapmayan, çeşitliliğe saygı duyan, hakkaniyete ve liyakate önem veren, yaptığı işi daha iyi yapabilme istiğine sahip ve katma değer üreten bir üniversite olarak aşağıdaki temel ilkelere uygun hareket eder. birey hak ve özgürlüklerine inanır ve saygı gösterir, sürdürülebilirlik ve çevreye saygı anlayışının gelişmesinde örnek olmayı amaçlar.​\nKıbrıs Amerikan Üniversitesi bünyesinde yer almak ve ailemizin bir parçası olmak için öz geçmişinizi ve başvurduğunuz pozisyonu info@auc.edu.tr adresine göndermeniz yeterlidir.",
+     "linkler": [
+      {
+       "t": "DUYURULAR",
+       "h": "https://auc.edu.tr/duyurular/"
+      },
+      {
+       "t": "İdari Kadro",
+       "h": "https://auc.edu.tr/kurumsal/idari-kadro/"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://auc.edu.tr/akademik/akademik-takvim/"
+      },
+      {
+       "t": "Akademik",
+       "h": "https://auc.edu.tr/kurumsal/insan-kaynaklari/#"
+      },
+      {
+       "t": "Akademik Kadro",
+       "h": "https://auc.edu.tr/akademik-kadro/"
+      },
+      {
+       "t": "Akademik Etkinlikler",
+       "h": "https://auc.edu.tr/akademik-etkinlikler/"
+      }
+     ]
+    },
+    {
+     "url": "https://www.google.com/maps/place/K%C4%B1br%C4%B1s+Amerikan+%C3%9Cniversitesi/@35.2112806,33.2493209,17z/data=!3m1!4b1!4m6!3m5!1s0x14de174fafce6283:0x2b52eca57f1dccc9!8m2!3d35.2112762!4d33.2518958!16s%2Fg%2F11c54hnj4m?entry=tts&g_ep=EgoyMDI2MTAxMy4wIPu8ASoASAFQAw%3D%3D&skid=5737f069-d55d-4322-983b-b03fe9542b16",
+     "http": 200,
+     "baslik": "Kıbrıs Amerikan Üniversitesi - Google Haritalar",
+     "metin": "\n\n\nRestoranlar\n\nOteller\n\nYapılacaklar\n\nToplu Taşıma\n\nOtopark\n\nEczaneler\n\nATM'ler\n\n\n\nKaydedildi\n\nSon öğeler\nKıbrıs Amerikan Üniversitesi\n\nUygulamayı indir\n\nFotoğrafları göster\nKıbrıs Amerikan Üniversitesi\n4,2\nÖzel Üniversite·\nGenel Bakış\nHakkında\n\nYol tarifi\n\nKaydet\n\nYakınında\n\nTelefona gönder\n\nPaylaş\n\nLefkoşa - Güzelyurt Anayolu, Alayköy 99200\n\n\nAçılmak üzere · 08:30\n\n\nauc.edu.tr\n\n\n\n+90 548 884 11 11\n\n\n\n6762+GQ Alayköy\n\n\n\nDüzenleme önerin\nEksik bilgileri ekleyin\n\n\nFotoğraf ekle\n\nYorum yazın\nBu veriler hakkında\n\nGoogle Haritalar'ın sınırlı görünümünü görüyorsunuz. Daha fazla göster\n\nYan paneli daralt\nOturum açın\n\n\n\n Katmanlar\nHarita verileri ©2026 Amerika Birleşik DevletleriŞartlarGizlilikÜrün Geri Bildirimi Gönder\n200 fit",
+     "linkler": []
+    }
+   ],
+   "alindi": "2026-12-09T09:28:40+03:00"
+  },
+  {
+   "uni": "Uluslararası Final Üniversitesi",
+   "site": "https://final.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:28:45+03:00"
+  },
+  {
+   "uni": "Kıbrıs Batı Üniversitesi",
+   "site": "https://kbu.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://kbu.edu.tr/\nCall log:\n  - navigating to \"https://kbu.edu.tr/\", waiting until \"domcontentloaded\"\n",
+   "alindi": "2026-12-09T09:29:07+03:00"
+  },
+  {
+   "uni": "Rauf Denktaş Üniversitesi",
+   "site": "https://rdu.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:29:12+03:00"
+  },
+  {
+   "uni": "Ada Kent Üniversitesi",
+   "site": "https://adakent.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://adakent.edu.tr/kariyer-merkezi/",
+     "http": 200,
+     "baslik": "Kariyer Merkezi – Ada Kent Üniversitesi",
+     "metin": "Nova İle Sohbet\ninfo@adakent.edu.tr  +90 (548) 829 8888\nİş Olanakları Aday Öğrenci\nÜniversitemiz\nAkademik\nÖğrenciler\nÖğrenci Adayları\nHizmet Ofisleri\nKampüste Yaşam\nOnline İşlemler\nİletişim\nKariyer Merkezi\nÖğrenci İşleri\nMerkezlerimiz\nSürekli Eğitim Merkezi\nTürkçe Öğrenim Merkezi\nKariyer Merkezi\nPsikolojik Danışmanlık ve Rehberlik Merkezi\nUluslararası Ofis\nBilgi İşlem\nMuhasebe\nKütüphane\nİnsan Kaynakları\nYetenek Kapısı\nhttps://www.yetenekkapisi.org/\nYerinde Uygulama Birimi\nKariyer Danışmanlığı\nMERKEZİN VERDİĞİ HİZMETLER:\nKariyer planı danışmanlığı (Randevu Sistemi),\nKariyer günleri organizasyonu,\nSertifika programları,\nMeslek tanıtımları,\nEğitim ve becerilerini doğru bir biçimde tanımalarına yardımcı olmak,\nİş arama teknikleri,\nİş dünyası ile aralarındaki bağlantıyı sağlama ve sektör tanıtımı,\nWorkshop ve seminerler düzenleyerek gerek akademik gerekse bireysel gelişime yönelik destek sağlamak,\nÖzgeçmiş ve ön yazı hazırlama,\nEtkili sunum teknikleri,\nMülakat teknikleri,\nİş ve staj başvuruları konusunda destek sağlamak,\nÖğrencilerimiz ve mezunlarımız ile sektörün öncü firmalarını bir araya getirmek amacıyla veri tabanı oluşturulması ve geliştirilmesini sağlamak,\nMezunlarımız ve öğrencilerimizi bir araya getirmek,\nMezunlarımız ile üniversitemizin iletişimini sürekli kılmak.\nHakkımızda\nTarihçe\nMisyon ve Vizyon\nKampüste Yaşam\nKantin ve Kafeteryalar\nAkademik Veri Sistemi\nRDLsis Veri Yönetim Sistemi\nRDLopen Açık Erişim Arşivi\nTüm Hakları Saklıdır © 2021 Ada Kent Üniversitesi / Sitedeki Içerikler Izinsiz Kullanılamaz",
+     "linkler": [
+      {
+       "t": "İş Birlikleri",
+       "h": "https://adakent.edu.tr/akademik-isbirlikleri/"
+      },
+      {
+       "t": "Akademik",
+       "h": "https://adakent.edu.tr/kariyer-merkezi/#menu-ana-menu"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://adakent.edu.tr/akademik-takvim/"
+      },
+      {
+       "t": "Akademik",
+       "h": "https://adakent.edu.tr/kariyer-merkezi/#"
+      }
+     ]
+    },
+    {
+     "url": "https://adakent.edu.tr/insan-kaynaklari/",
+     "http": 200,
+     "baslik": "İnsan Kaynakları – Ada Kent Üniversitesi",
+     "metin": "Nova İle Sohbet\ninfo@adakent.edu.tr  +90 (548) 829 8888\nİş Olanakları Aday Öğrenci\nÜniversitemiz\nAkademik\nÖğrenciler\nÖğrenci Adayları\nHizmet Ofisleri\nKampüste Yaşam\nOnline İşlemler\nİletişim\nİnsan Kaynakları\nÖğrenci İşleri\nMerkezlerimiz\nSürekli Eğitim Merkezi\nTürkçe Öğrenim Merkezi\nKariyer Merkezi\nPsikolojik Danışmanlık ve Rehberlik Merkezi\nUluslararası Ofis\nBilgi İşlem\nMuhasebe\nKütüphane\nİnsan Kaynakları\nAda Kent Üniversitesinin misyon, vizyon ve temel değerleri ile uyumlu, bu değerlere sürekli katma değer sağlayacak ulusal ve uluslararası insan kaynağını planlamak, performans değerlendirme kriterlerini oluşturmak, mesleki yetkinliklerini sürekli iyileştirmek amacı ile yapılandırılmıştır.\nİnsan Kaynakları Koordinatörlüğünün görevleri şunlardır:\nPersonel özlük dosyalarının oluşturulması ve güncellenmesi işlemlerini yürütmek,\nPersonel izinleri ile raporlarını sisteme kaydetmek ve ilgili yöneticiye raporlamak,\nTutanak, ihtar, savunma gibi evrakları hazırlamak,\nPersonelin aylık maaş hesaplamalarını yapmak ve maaş bordrolarını düzenlemek,\nPersonel kıdem ve ihbar yükümlülüklerinin takibini yapmak,\nPersonelin günlük ve aylık puantajlarını hazırlamak,\nPersonel işe giriş ve işten çıkış işlemlerini kanun ve mevzuatlara uygun şekilde gerçekleştirmek,\nİnsan kaynakları departmanı ile kurumun personel ihtiyacını belirleyerek iş ilanlarını düzenlemek,\nİşe alım ön elemeleri ve ön görüşmelerini gerçekleştirmek,\nAdayların referans kontrollerini yapmak,\nYeni personelin oryantasyon ve işbaşı sürecinde görev almak,\nSGK ve İş Kurumu gibi resmi kurumlarla olan yazışmaları gerçekleştirmek,\nİş güvenliği ile yasal prosedürlerin kontrolünü ve takibini yürütmek\nBAŞVURU\nÜniversitesindeki açık pozisyonları sitemiz üzerinden takip edebilir veya kariyer@adakent.edu.tr adresine özgeçmiş gönderilebilir.\nİş Başvuru Formu\nHakkımızda\nTarihçe\nMisyon ve Vizyon\nKampüste Yaşam\nKantin ve Kafeteryalar\nAkademik Veri Sistemi\nRDLsis Veri Yönetim Sistemi\nRDLopen Açık Erişim Arşivi\nTüm Hakları Saklıdır © 2021 Ada Kent Üniversitesi / Sitedeki Içerikler Izinsiz Kullanılamaz",
+     "linkler": [
+      {
+       "t": "İş Birlikleri",
+       "h": "https://adakent.edu.tr/akademik-isbirlikleri/"
+      },
+      {
+       "t": "Akademik",
+       "h": "https://adakent.edu.tr/insan-kaynaklari/#menu-ana-menu"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://adakent.edu.tr/akademik-takvim/"
+      },
+      {
+       "t": "Akademik",
+       "h": "https://adakent.edu.tr/insan-kaynaklari/#"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:29:36+03:00"
+  },
+  {
+   "uni": "Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
+   "site": "https://kstu.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://kstu.edu.tr/page/insan-kaynaklari",
+     "http": 200,
+     "baslik": "İnsan Kaynakları | Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
+     "metin": "Akademik Takvim\nPoliklinik Hizmetleri\nOBİS\nKurumsal\nAkademik\nİdari\nÖğrenci İşleri\nAday Öğrenci\nInternational Office\nİletişim\nİnsan Kaynakları\nİnsan Kaynakları - IK\nKurumsal Kimlik\nStratejik Plan\nKalite Politikamız\nGizlilik Politikası\nGeri\nHatice ALİBEY\nİnsan Kaynakları Uzmanı\nİletişim\nik@kstu.edu.tr\nEvrensel etik değerlere bağlı, vizyoner ve misyoner bakış açısına sahip, kurumsal değerleri geliştirebilecek potansiyele sahip bireyleri istihdam etmek, üniversitemizin insan kaynakları politikasının temelini oluşturur.\nİnsan odaklı iş üreten üniversitemiz, en değerli varlığın ”insan” olduğunu kabul ederek çalışanlarının kişisel gelişimleri için çok yönlü eğitimleri planlar ve uygular.\nÜniversitemiz, çalışanlarının motivasyonunu arttırmak, yaratıcılık, yenilikçilik ve girişimcilik ruhlarını ön plana çıkararak kendilerine ve çevrelerine değer katmalarını sağlamak, ekip çalışmasını ve ”biz” duygusunu geliştirmek, insana ve çevreye duyarlı bir rol ile kurumsal politikaların uygulanmasını sağlayan ve geliştiren çok yönlü uluslararası bir insan portföyünü hedeflemektedir.\nBizimle iletişim kurun\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi\nKutlu Adalı Bulvarı, Güzelyurt, KKTC\n10 Mersin T.C, Mersin, Türkiye\nÜcretsiz Çağrı Merkezi\n+90 850 811 53 53\nHakkımızda\nHakkımızda\nKSTU Poliklinik\nAday Öğrenci\nİletişim\nFakülteler\nDiş Hekimliği Fakültesi\nEczacılık Fakültesi\nSağlık Bilimleri Fakültesi\nSosyal ve Beşeri Bilimler Fakültesi\nVeteriner Fakültesi\nTıp Fakültesi\nYüksekokullar\nBeden Eğitimi ve Spor Y.Okulu\nSağlık Hizmetleri M. Yüksekokulu\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi 2026 © Bütün hakları saklıdır.",
+     "linkler": [
+      {
+       "t": "Akademik Takvim",
+       "h": "https://kstu.edu.tr/page/akademik-takvim"
+      }
+     ]
+    },
+    {
+     "url": "https://kstu.edu.tr/page/insan-kaynaklari-db",
+     "http": 200,
+     "baslik": "İnsan Kaynakları | Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
+     "metin": "Akademik Takvim\nPoliklinik Hizmetleri\nOBİS\nKurumsal\nAkademik\nİdari\nÖğrenci İşleri\nAday Öğrenci\nInternational Office\nİletişim\nİnsan Kaynakları\nÖğrenci Dekanlığı\nİdari İşler Müdürlüğü\nBilgi Teknolojileri Koordinatörlüğü\nİnsan Kaynakları\nGenel Muhasebe\nGeri\nHatice ALİBEY\nİnsan Kaynakları Uzmanı\nİletişim\nik@kstu.edu.tr\nGörev, Yetki ve Sorumlulukları:\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi’ne ait yönetmelik, yönerge ve prosedürler konusunda bilgili olmak ve görev tanımındaki görevleri yerine getirirken bu yönetmelik, yönerge ve prosedürlere uygun hareket etmek,\nKendi sorumluluğuna giren işlerle ilgili olarak kurum içi bilgilendirme ve idari takvimin takibini yapmak,\nÜniversitenin insan gücü planlaması ve personel politikasıyla ilgili çalışmalar yapmak, personel sisteminin geliştirilmesiyle ilgili önerilerde bulunmak,\nAkademik ve idari personelin, atama ve terfi işlemlerinin, yurt içi ve yurt dışı görevlendirme işlemlerinin, göreve başlama ve ayrılma işlemlerinin düzenli bir şekilde yürütülmesini sağlamak,\nDers saati ücreti ilkesine göre görevlendirilen akademik ve idari personelin, görevlendirme ve izin işlemleri ile tahakkuk evraklarının hazırlanmasını sağlamak,\nYabancı uyruklu akademik ve idari personelin çalışma izinleri ile ikametgah izinlerini almak, ayrılanların ilgili makamlara bildirilmesini sağlamak,\nTam zamanlı akademik ve idari personelin, kimlik işlemlerini yapmak; doğum, ölüm, hastalık, evlilik gibi hallerde ilgili işlemleri yapmak; gerekli durumlarda personeli bilgilendirmek; Yıllık izinlerin kontrol ve takip işlemlerinin düzenli olarak yürütülmesini sağlamak,\nTam zamanlı akademik ve idari personelin, kimlik işlemlerini yapmak; doğum, ölüm, hastalık, evlilik gibi hallerde ilgili işlemleri yapmak; gerekli durumlarda personeli bilgilendirmek; Yıllık izinlerin kontrol ve takip işlemlerinin düzenli olarak yürütülmesini sağlamak,\nTüm personelin pasaport işlemlerinin takibinin yapılmasını sağlamak,\nKuruma yapılan iş başvurularının, ihtiyaç duyulduğunda yararlanılmak üzere “başvuru havuzunda” toplanmasını sağlamak,\nİşe alım işlemlerinin, işe alım prosedürüne uygun olarak organize edilmesini sağlamak,\nAkademik ve idari personelin performans değerlendirmelerini ilgili prosedürlere uygun olarak gerçekleştirmek,\nKurum için gerekli olan akademik ve idari personelle ilgili istatistiki bilgilerin raporlarının hazırlanmasını sağlamak,\nRektörlük ve Genel Sekreterlik tarafından verilecek benzeri işleri yapmak.\nKuzey Kıbrıs Türk Cumhuriyeti İş Yasası\nKKTC İş Yasası\nBağlı Olduğu Üst Birim\nGenel Sekreterlik\nBizimle iletişim kurun\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi\nKutlu Adalı Bulvarı, Güzelyurt, KKTC\n10 Mersin T.C, Mersin, Türkiye\nÜcretsiz Çağrı Merkezi\n+90 850 811 53 53\nHakkımızda\nHakkımızda\nKSTU Poliklinik\nAday Öğrenci\nİletişim\nFakülteler\nDiş Hekimliği Fakültesi\nEczacılık Fakültesi\nSağlık Bilimleri Fakültesi\nSosyal ve Beşeri Bilimler Fakültesi\nVeteriner Fakültesi\nTıp Fakültesi\nYüksekokullar\nBeden Eğitimi ve Spor Y.Okulu\nSağlık Hizmetleri M. Yüksekokulu\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi 2026 © Bütün hakları saklıdır.",
+     "linkler": [
+      {
+       "t": "Akademik Takvim",
+       "h": "https://kstu.edu.tr/page/akademik-takvim"
+      }
+     ]
+    },
+    {
+     "url": "https://kstu.edu.tr/duyuru-detay/akademik-munhal-15-temmuz",
+     "http": 200,
+     "baslik": "Akademik Münhal - 15 Temmuz | Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
+     "metin": "Akademik Takvim\nPoliklinik Hizmetleri\nOBİS\nKurumsal\nAkademik\nİdari\nÖğrenci İşleri\nAday Öğrenci\nInternational Office\nİletişim\nAkademik Münhal - 15 Temmuz\nTarih\n27 Tem 2026, Pazartesi\nGeri\nAkademik Münhal - 15 Temmuz\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi Rektörlüğünden\nÜniversitemizin aşağıda belirtilen bölüm ve programlarına ilgili mevzuat hükümleri doğrultusunda tam zamanlı Öğretim Elemanları alınacaktır. Son başvuru tarihi, 15.08.2026 olup; Başvurular, şahsen veya elektronik posta yoluyla yapılacaktır.\nBaşvuru İletişim Bilgileri:\nKutlu Adalı Bulvarı, Güzelyurt / KKTC.\nTel: 0 (392) 444 57 88\nrektorluk@kstu.edu.tr\nBizimle iletişim kurun\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi\nKutlu Adalı Bulvarı, Güzelyurt, KKTC\n10 Mersin T.C, Mersin, Türkiye\nÜcretsiz Çağrı Merkezi\n+90 850 811 53 53\nHakkımızda\nHakkımızda\nKSTU Poliklinik\nAday Öğrenci\nİletişim\nFakülteler\nDiş Hekimliği Fakültesi\nEczacılık Fakültesi\nSağlık Bilimleri Fakültesi\nSosyal ve Beşeri Bilimler Fakültesi\nVeteriner Fakültesi\nTıp Fakültesi\nYüksekokullar\nBeden Eğitimi ve Spor Y.Okulu\nSağlık Hizmetleri M. Yüksekokulu\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi 2026 © Bütün hakları saklıdır.",
+     "linkler": [
+      {
+       "t": "Akademik Takvim",
+       "h": "https://kstu.edu.tr/page/akademik-takvim"
+      },
+      {
+       "t": "Türkçe",
+       "h": "https://kstu.edu.tr/tr/duyuru-detay/akademik-munhal-15-temmuz"
+      },
+      {
+       "t": "İngilizce",
+       "h": "https://kstu.edu.tr/en/duyuru-detay/akademik-munhal-15-temmuz"
+      },
+      {
+       "t": "Fransızca",
+       "h": "https://kstu.edu.tr/fr/duyuru-detay/akademik-munhal-15-temmuz"
+      },
+      {
+       "t": "Arapça",
+       "h": "https://kstu.edu.tr/ar/duyuru-detay/akademik-munhal-15-temmuz"
+      },
+      {
+       "t": "Frasça",
+       "h": "https://kstu.edu.tr/fa/duyuru-detay/akademik-munhal-15-temmuz"
+      }
+     ]
+    },
+    {
+     "url": "https://kstu.edu.tr/duyuru-detay/akademik-munhal-22-mayis-2026",
+     "http": 200,
+     "baslik": "Akademik Münhal - 22 Mayıs 2026 | Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
+     "metin": "Akademik Takvim\nPoliklinik Hizmetleri\nOBİS\nKurumsal\nAkademik\nİdari\nÖğrenci İşleri\nAday Öğrenci\nInternational Office\nİletişim\nAkademik Münhal - 22 Mayıs 2026\nTarih\n22 May 2026, Cuma\nGeri\nAkademik Münhal - 22 Mayıs 2026\nBizimle iletişim kurun\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi\nKutlu Adalı Bulvarı, Güzelyurt, KKTC\n10 Mersin T.C, Mersin, Türkiye\nÜcretsiz Çağrı Merkezi\n+90 850 811 53 53\nHakkımızda\nHakkımızda\nKSTU Poliklinik\nAday Öğrenci\nİletişim\nFakülteler\nDiş Hekimliği Fakültesi\nEczacılık Fakültesi\nSağlık Bilimleri Fakültesi\nSosyal ve Beşeri Bilimler Fakültesi\nVeteriner Fakültesi\nTıp Fakültesi\nYüksekokullar\nBeden Eğitimi ve Spor Y.Okulu\nSağlık Hizmetleri M. Yüksekokulu\nKıbrıs Sağlık ve Toplum Bilimleri Üniversitesi 2026 © Bütün hakları saklıdır.",
+     "linkler": [
+      {
+       "t": "Akademik Takvim",
+       "h": "https://kstu.edu.tr/page/akademik-takvim"
+      },
+      {
+       "t": "Türkçe",
+       "h": "https://kstu.edu.tr/tr/duyuru-detay/akademik-munhal-22-mayis-2026"
+      },
+      {
+       "t": "İngilizce",
+       "h": "https://kstu.edu.tr/en/duyuru-detay/akademik-munhal-22-mayis-2026"
+      },
+      {
+       "t": "Fransızca",
+       "h": "https://kstu.edu.tr/fr/duyuru-detay/akademik-munhal-22-mayis-2026"
+      },
+      {
+       "t": "Arapça",
+       "h": "https://kstu.edu.tr/ar/duyuru-detay/akademik-munhal-22-mayis-2026"
+      },
+      {
+       "t": "Frasça",
+       "h": "https://kstu.edu.tr/fa/duyuru-detay/akademik-munhal-22-mayis-2026"
+      },
+      {
+       "t": "Geri",
+       "h": "https://kstu.edu.tr/duyuru-detay/akademik-munhal-15-temmuz"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:30:06+03:00"
+  },
+  {
+   "uni": "Bahçeşehir Kıbrıs Üniversitesi",
+   "site": "https://baucyprus.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://baucyprus.edu.tr/tr/alumni-career",
+     "http": 200,
+     "baslik": "Mezunlar Ofisi ve Kariyer Merkezi - BAU Kıbrıs",
+     "metin": "MEZUNLAR OFİSİ VE KARİYER MERKEZİ\nMÜKEMMELLİK YOLCULUĞUNUZDA ÖMÜR BOYU YANINIZDAYIZ\nÜniversite Senatosu kararıyla kurulan Mezunlar Ofisi ve Kariyer Merkezi, öğrencilerimizin akademik yaşamları ile profesyonel kariyerleri arasında güçlü ve sürdürülebilir bir köprü oluşturmayı amaçlamaktadır.\nMerkezimizin misyonu iki temel eksen üzerine inşa edilmiştir: Öğrencilerimizi, küresel iş gücü piyasasında fark yaratmalarını sağlayacak bilgi, beceri ve yetkinliklerle donatmak; aynı zamanda her geçen gün büyüyen küresel mezun ağımızla üniversitemiz arasında ömür boyu sürecek, karşılıklı değer ve fayda temelinde güçlü bir bağ oluşturmak.\nKariyer yolculuğuna yön vermeye çalışan bir öğrenci, mesleki gelişimini sürdürmek isteyen bir mezun ya da nitelikli ve yetkin uluslararası insan kaynağına ulaşmayı hedefleyen bir işveren olmanız fark etmeksizin, Mezunlar Ofisi ve Kariyer Merkezi, akademik yaşamdan profesyonel yaşama uzanan yolculuğunuzun her aşamasında yanınızdadır.\nBU SAYFADA\n01\nÖğrenciler İçin Kariyer Hizmetleri\n02\nMezun Hizmetleri ve Sürekli Öğrenme\n03\nMesleki Gelişim Birimi\n04\nMezun Haberleri\nBAU KIBRIS - ALAYKÖY KAMPÜSÜ\nÖĞRENCİLER İÇİN KARİYER HİZMETLERİ\nProfesyonel yolculuğunuz BAU Kıbrıs'taki ilk gününüzde başlar. Kariyer Merkezi, öğrencilerimizin akademik yaşamdan profesyonel hayata geçişlerini desteklemek amacıyla kişiselleştirilmiş rehberlik, kariyer danışmanlığı ve gelişim araçları sunmaktadır. Öğrencilerimizin ilgi, yetkinlik ve kariyer hedefleri doğrultusunda kendilerini geliştirmelerine; iş dünyasının ihtiyaç duyduğu bilgi, beceri ve yetkinlikleri kazanmalarına ve mezuniyet sonrasında başarılı ve sürdürülebilir kariyerler inşa etmelerine katkı sağlamaktadır. Kariyer yolculuğunuzun her aşamasında, BAU Kıbrıs sizinle. Üniversitemiz, öğrencilerimizin kariyer yolculuklarını desteklemek ve onları iş dünyasıyla buluşturmak amacıyla yıl boyunca farklı sektörlerden öncü iş veren temsilcilerini kampüsümüzde ağırlamaktadır. Düzenlenen seminerler, şirket tanıtımları ve kariyer söyleşileri sayesinde öğrencilerimiz sektör dinamiklerini yakından tanıma ve doğrudan iletişim kurma fırsatı yakalamaktadır. 🔗 2025–2026 Akademik Yılı \"Kampüste İşveren Varlığı ve İstihdam Edilebilirlik Raporu\"nu incelemek için tıklayınız.\n01\nBirebir Kariyer Danışmanlığı\nAkademik güçlü yönlerinizi gelecekteki kariyer yollarıyla buluşturan kişiye özel rehberlik.\n02\nCV ve Ön Yazı Atölyeleri\nEtkileyici ve profesyonel başvurular hazırlamanız için uygulamalı atölyeler ve geri bildirim oturumları.\n03\nMülakat Hazırlığı\nİş dünyasına güvenle adım atmanız için gerçekçi deneme mülakatları ve geri bildirim oturumları.\n04\nStaj ve İşe Yerleştirme\nSize özel iş ilanları ve kampüsteki kariyer fuarları aracılığıyla yerel ve uluslararası işverenlerle doğrudan bağlantı.\n2026-2027 Etkinlikleri\nNo\tTarih\tEtkinlik Adı\tEtkinlik Türü\tDüzenleyen Bölüm / Birim\tEtkinlik Sorumlusu\tKonuşmacı / Misafir\tYer\tHedef Kitle\tSaat\tKatılımcı Sayısı\n1\tTüm Akademik yıl boyunca\tBirebir Kariyer Danışmanlığı\tKariyer Geliştirme\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma ve Jayna Ludick\tKariyer Merkezi ekibi / görevlendirilen akademik personel\tKariyer Merkezi Ofisi\tÖğrenciler\t09:00–17:00\t250\n2\tTüm Akademik yıl boyunca\tStaj ve İşe Yerleştirme\tKariyer Geliştirme\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma ve Jayna Ludick\tNancy Nneoma ve Jayna Ludick\tKariyer Merkezi Ofisi\tÖğrenciler\t09:00–17:00\t89\n3\t01.12.2026\tDijital Ayak İziniz: Çevrimiçi Kimliğinizi ve İtibarınızı Korumak\tTeknoloji Kariyer Söyleşisi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tMr Chidi (BT Teknik Müdürü)\tB Blok Seminer Odası\tTüm üniversite\t11:00\n4\t03.12.2026\tÖzgeçmiş Yazımı ve İş Başvuruları\tMesleki Beceri Geliştirme Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tÖğr. Gör. Eda Asilmaz\tB Blok Seminer Odası\tÖğrenciler\t11am\n5\t07.12.2026\tKısa Konuşma 1: Yapay Zekâ Araç Setiniz: Her üniversite öğrencisinin bilmesi gereken yapay zekâ araçları\tKariyer Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDr Abdallah Merhebi\tB Blok Seminer Odası\tÖğrenciler\t12pm\n6\t08.12.2026\tKısa Konuşma 1: Girişimcilik / İK (başlık belirlenecek)\tGirişimcilik / Kariyer Atölyesi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tYrd. Doç. Dr. Izzet Atalay\tB Blok Seminer Odası\tÜniversite topluluğuna açık\t11am\n7\t09.12.2026\tTürkiye'nin Stratejik Dengeleme Politikası: Çok Kutuplu Dünyada Bir Denge Devleti\tKariyer Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tJayna Ludick\tDoç. Dr. Mehtap Kara\tB Blok Seminer Odası\tÖğrenciler\t2:00 p.m.\n8\t17.12.2026\tAkademik Stres ve Sınav Kaygısıyla Başa Çıkma\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tJayna Ludick\tÖğr. Gör. Ibrahim Ray\tDerslik\tÖğrenciler\t11am\n9\t25.02.2027\tKısa Konuşma 2: Girişimcilik / İK (başlık belirlenecek)\tGirişimcilik / Kariyer Atölyesi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tYrd. Doç. Dr. Izzet Atalay\tB Blok Seminer Odası\tÜniversite topluluğuna açık\tTBC\n10\t01.03.2027\tKuzey Kıbrıs'ta Uluslararası Öğrenciler: Hukuki Farkındalık ve Pratik Konular\tMesleki Beceri Geliştirme Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tÖğr. Gör. Esra Ersoy / BAU Hukuk Topluluğu\tB Blok Seminer Odası\tÖğrenciler\tTBC\n11\t02.03.2027\tAmerika Sonrası NATO'da Türkiye'nin Rolü: Dengeleyici Müttefik ve Avrupa'nın Stratejik Özerkliği\tKariyer Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDoç. Dr. Mehtap Kara\tB Blok Seminer Odası\tÖğrenciler\t2:00 p.m\n12\t03.03.2027\tYükseköğretim Yönetiminde Misafirperverlik Sanatı: Yükseköğretimde Mükemmellik, Hizmet ve Eşsiz Deneyim Kültürü Oluşturmak\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tYrd. Doç. Dr. Catherine Banga\tB Blok Seminer Odası\tAkademik ve idari personel; Turizm öğrencileri ve diğerleri\tTBC\n13\t16.03.2027\tAlım Satım ve Yatırım\tGirişimcilik / Kariyer Atölyesi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tYrd. Doç. Dr. Acheme Odeh\tB Blok Seminer Odası\tÖğrenciler\tTBC\n14\t17.03.2027\tİlham Veren Konuşma: Hazır Olmadan Başla!\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tNuket Tanol, Uluslararası Ofis Direktörü\tB Blok Seminer Odası\tTüm üniversite\tTBC\n15\t22.03.2027\tStaj / Yapay Zekâ ve Robotik (farklı konu; belirlenecek)\tKariyer Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDr Abdallah Merhebi\tB Blok Seminer Odası\tÖğrenciler\tTBC\n16\t25.03.2027\tGünlük Hayatta Yapay Zekâ: Geleceğimizi Şekillendiren Teknolojiyi Anlamak\tTeknoloji Kariyer Söyleşisi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDoç. Dr. Hüseyin Güney\tB Blok Seminer Odası\tÜniversite topluluğuna açık\tTBC\n17\t30.03.2027\tÖnce Kendine Liderlik Et: Sınıfa liderlik edenler için öz liderlik\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tYrd. Doç. Dr. Vildan Esenyel\tB Blok Seminer Odası\tAkademik personel\t10:00–11:00\n18\t19.04.2027\tKonu belirlenecek\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDoç. Dr. Özlem Ercantan\tB Blok Seminer Odası\tBelirlenecek\tTBC\n19\t20.04.2027\tMülakata Hazırlık\tMesleki Beceri Geliştirme Atölyesi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tÖğr. Gör. Eda Asilmaz\tB Blok Seminer Odası\tÖğrenciler\tTBC\n20\t28.04.2027\tTüketici Hakları: Alışveriş, Hizmetler ve Çevrimiçi İşlemler\tMesleki Beceri Geliştirme Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tÖğr. Gör. Esra Ersoy; Dr Nezihe Tekman (konuk, teyit bekliyor)\tB Blok Seminer Odası\tÜniversite topluluğuna açık\tTBC\n21\t03.05.2027\tİş Arayışında LinkedIn\tMesleki Beceri Geliştirme Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tJayna Ludick\tNancy Nneoma\tB Blok Seminer Odası\tÖğrenciler\tTBC\n22\t05.05.2027\tDijital Ayak İziniz: Çevrimiçi Kimliğinizi ve İtibarınızı Korumak\tTeknoloji Kariyer Söyleşisi\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tMr Chidi (BT Teknik Müdürü)\tB Blok Seminer Odası\tTüm üniversite\tTBC\n23\t07.05.2027\tKonu belirlenecek\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDoç. Dr. Özlem Ercantan\tB Blok Seminer Odası\tBelirlenecek\tTBC\n24\t12.05.2027\tKuzey Kıbrıs Hukuk Sistemini Anlamak\tMesleki Beceri Geliştirme Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tÖğr. Gör. Esra Ersoy; Buse Yalauç (konuk konuşmacı teyit edilecek)\tB Blok Seminer Odası\tÖğrenciler\tTBC\n25\t26.05.2027\tAkademik Stres ve Sınav Kaygısıyla Başa Çıkma\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tDr Ibrahim Ray\tDerslik\tÖğrenciler\tTBC\n26\t28.05.2027\tTükenmişliğin Ötesinde: Sağlıklı ve Sürdürülebilir İş Yerleri Kurmak\tMesleki Gelişim Semineri\tMezunlar Ofisi ve Kariyer Merkezi\tNancy Nneoma\tYrd. Doç. Dr. Parisa Gharibi Khoshkar\tB Blok Seminer Odası\tAkademik ve idari personel\tTBC\nDUYURULAR\nTüm Duyurular\nEtkinlik takvimi 2026-2027 Akademik Yılı kayıt haftası öncesinde duyurulacaktır.\n22 Eylül 2026\nEtkinlik takviminin tamamı kayıt haftasından bir hafta önce duyurulacaktır.\nMEZUN HİZMETLERİ VE SÜREKLİ ÖĞRENME\nBAU Kıbrıs'ta mezuniyet yolculuğunuzun sonu değil, ömür boyu sürecek bir iş birliğinin başlangıcıdır. Kampüsümüzden ayrıldıktan çok sonra da mesleki gelişiminizi desteklemeyi sürdürüyoruz.\nÇevrim İçi Sertifika Programları\nSürekli değişen küresel iş piyasasında rekabetçi kalmanız için mezunlarımıza özel, yüksek etkili çevrim içi sertifika programlarını sunmaktan gurur duyuyoruz. Esnek yapıdaki bu programlar teknoloji, iş dünyası, liderlik ve uzmanlık gerektiren sektör becerilerindeki güncel eğilimleri kapsar.\nÜcretsiz ve destekli bu sertifika programlarına erişmek için birkaç dakikanızı ayırarak profilinizi güncelleyin ve mesleki hedeflerinizi Mezun Güncelleme ve Kayıt Formu aracılığıyla bizimle paylaşın. Geri bildirimleriniz, kariyer ihtiyaçlarınıza uygun programlar geliştirmemizi sağlar.\nMezun Kayıt Formu ve Program Kataloğu\nBilgilerinizi 5–10 dakikada güncelleyerek yaklaşan çevrim içi sertifika programlarına kaydolun ve mezun olduğunuz üniversitenin uluslararası konumuna katkı sağlayın.\nMEZUN FORMU\nDUYURULAR\nTüm Duyurular\nEtkinlik takvimi 2026-2027 Akademik Yılı kayıt haftası öncesinde duyurulacaktır.\n22 Eylül 2026\nEtkinlik takviminin tamamı kayıt haftasından bir hafta önce duyurulacaktır.\nMESLEKİ GELİŞİM BİRİMİ\nBahçeşehir Kıbrıs Üniversitesi'nin gelişimi, özverili akademik ve idari kadrosunun sürekli ilerlemesine dayanır. Mesleki Gelişim Birimi; kurum içi yeniliği, eğitimde mükemmelliği ve operasyonel verimliliği güçlendirmek için özenle hazırlanmış uzmanlık programları sunar.\nAkademik Personel İçin\nYenilikçi öğretim atölyeleri, araştırma yöntemleri, dijital öğretim araçlarının entegrasyonu ve küresel akademik iş birliği stratejileri.\nİdari Personel İçin\nİleri düzey proje yönetimi, liderlik gelişimi, kültürler arası iletişim ve dijital iş akışı optimizasyonu eğitimleri.\nDUYURULAR\nTüm Duyurular\nEtkinlik takvimi 2026-2027 Akademik Yılı kayıt haftası öncesinde duyurulacaktır.\n22 Ekim 2026\nEtkinlik takviminin tamamı kayıt haftasından bir hafta önce duyurulacaktır.\nBAU KIBRIS - KÜRESEL MEZUN AĞI\nMEZUN HABERLERİ\nTüm Mezun Haberleri\nMezun olduğunuz üniversiteyle ve mezun arkadaşlarınızla bağınızı koruyun. Bu bölüm, dünyanın dört bir yanındaki BAU Kıbrıs mezunlarının başarılarını, dönüm noktalarını ve ilham veren yolculuklarını paylaşır.\nTümü\nMezunlarımızdan Gurur Verici Bir Başarı\nBilgisayar Mühendisliği mezunumuz Diocleciano Macune’nin, kurumunun düzenlediği slogan yarışmasını ilham verici “Dijital İnovasyon, Gerçek Etki.” sloganıyla kazanmasını büyük bir mutlulukla kutluyoruz.\nYeni Araştırma Laboratuvarları Açıldı\nAlayköy Kampüsü — Eylül 2026\nBAU Kıbrıs Küresel İş Birliklerini Genişletiyor\nLefkoşa, Kıbrıs — Ağustos 2026\nİLETİŞİM\nMEZUNLAR OFİSİ\nalumni@baucyprus.edu.tr\nKARİYER MERKEZİ\ncareer@baucyprus.edu.tr",
+     "linkler": [
+      {
+       "t": "Akademik",
+       "h": "https://baucyprus.edu.tr/tr/alumni-career#"
+      },
+      {
+       "t": "Eczacılık Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/faculty-of-pharmacy"
+      },
+      {
+       "t": "Eğitim Bilimleri Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/faculty-of-educational-sciences"
+      },
+      {
+       "t": "Hukuk Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/faculty-of-law"
+      },
+      {
+       "t": "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/economics-administrative-and-social-sciences"
+      },
+      {
+       "t": "Mimarlık ve Mühendislik Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/architecture-and-engineering-faculty"
+      },
+      {
+       "t": "Sağlık Bilimleri Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/faculty-of-health-sciences"
+      },
+      {
+       "t": "Turizm Fakültesi",
+       "h": "https://baucyprus.edu.tr/tr/academics/faculty-of-tourism-home-faculty-of-tourism"
+      },
+      {
+       "t": "Meslek Yüksekokulu",
+       "h": "https://baucyprus.edu.tr/tr/academics/vocational-school"
+      },
+      {
+       "t": "Sağlık Bilimleri Meslek Yüksekokulu",
+       "h": "https://baucyprus.edu.tr/tr/academics/vocational-school-of-health-sciences"
+      },
+      {
+       "t": "Enstitü Akademik Takvimi",
+       "h": "https://baucyprus.edu.tr/tr/institute-academic-calendar"
+      },
+      {
+       "t": "Akademik Takvim",
+       "h": "https://baucyprus.edu.tr/tr/academic-calendar"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:30:18+03:00"
+  },
+  {
+   "uni": "Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi",
+   "site": "https://arucad.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://sis.arucad.edu.tr/oibs/kariyer/login.aspx",
+     "http": 200,
+     "baslik": "Mezun Bilgi Sistemi",
+     "metin": "Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi\nMezun Bilgi Sistemi\nEnglish\nMezunlar Portalına\nGiriş\nÖnlisans Mezunu\n0\nLisans Mezunu\n262\nLisansüstü Mezunu\n23\nDuyurular\nIn Situ 26: Sound Arts and Design Department Community Showcase\t09.04.2026\nSeminar: “Meaning and Narrative in Musical Improvisation”\t09.04.2026\nOccupational Safety and Health (OSH) Awareness Training\t03.04.2026\nWebinar: “Girne Beneath The Surface: Piecing Together The Archaeology Of Kyrenia”\t31.03.2026\nStudent Exhibition of the 2025-2026 Fall Semester\t31.03.2026\nWebinar: “Design With Nature”\t30.03.2026\nBouldering Club: Climbing Session\t28.03.2026\nWorld Theatre Day\t25.03.2026\nExhibition: Inward\t12.03.2026\nARUCAD Workshops Week 2026\t10.02.2026\nThe Frequency of the Soul | Yoga Event\t30.01.2026\nUnsustainable | Performance\t26.01.2026\nBeyond The Visible | Performance\t26.01.2026\nIn the Shadow of Hunger | Performance\t26.01.2026\nBreath Balance | Yoga & Breath Awareness\t22.01.2026\nGame Audio Week at ARUCAD\t19.01.2026\nDance Club Workshop Day: Showcase\t16.01.2026\nNature Sports Club Hiking Trip – Geçitköy Dam Area\t15.01.2026\nExhibition: Soil & Water: Mediterranean Crossing\t14.01.2026\nARUCAD 6th International High School Design Competition Award Ceremony I 21 November 2025 I Art Gallery\t21.11.2025\nThe 8th Academic Year of the Arkin University of Creative Arts and Design (ARUCAD) will open with a lecture titled “The Playing Human” by actor and director Ali Düşenkalkar\t18.11.2025\nDomus Academy Design Probes - September 2024\t11.09.2024\nDomus Academy Milano - Scholarship Initiative for 2-year Master of Arts Degree Programmes\t03.09.2024\nHaberler\nARUCAD English Preparatory School Academics Deliver Presentation at International Conference\t06.04.2026\nARUCAD English Preparatory School Participates in EAQUALS International Conference\t06.04.2026\nARUCAD Signs Cooperation Protocol with the Chamber of Landscape Architects and Chamber of Interior Architects under KTMMOB\t27.03.2026\nCOOPERATION PROTOCOL SIGNED BETWEEN EMU AND ARUCAD\t25.03.2026\nDouble Accreditation Achievement from ARUCAD Faculty of Communication\t23.03.2026\nARUCAD and North Cyprus Turkcell Sign Cooperation Protocol\t13.03.2026\nAwards Presented at the ARUCAD Cinematic Seeds Festival\t02.03.2026\nBIOMORPHS Exhibition by ARUCAD Graduate Asu Bağseven Opens in Kyrenia\t05.02.2026\nARUCAD Admitted to Membership of the International Association of Universities\t12.01.2026\nARUCAD Industrial Design Students Advance to the Final Stage of the 16th National Furniture Design Competition\t09.01.2026\n“Methodologies and Practices in Composition-Based Sound” Webinar Held at ARUCAD\t08.01.2026\nARUCAD Contemporary Dance Workshop: “Dance Installation” with Melih Kıraç\t14.11.2025\n“Seeds of Innovation” Seminar and Workshop Held at ARUCAD with Tobia Repossi\t13.11.2025\nMine Atlı Addressed Human Trafficking at ARUCAD / Mine Atlı, ARUCAD’da İnsan Ticareti Konusunu Ele Aldı\t06.11.2025\nEtkinlikler\nARUCAD Hosts “Meet the Alumni” Seminar for First-Year Students\t09.06.2026\n“Pathways to a Global Design Career” Session Held at ARUCAD\t21.05.2026\nSeminar on the Future of Creative Services Held at ARUCAD\t21.05.2026\nARUCAD Career Days Begin with Rasıh Reşat’s Seminar Titled “The Evolving Role of Journalism in the Digital Age”\t05.05.2026\nWorkshop: “3D Textiles and Fashion Design”\t08.04.2026\nWebinar: “Overseas Neolithization; Cyprus Between the Levant, Anatolia and Mesopotamia”\t07.04.2026\nSeminar: “Moodboard Workshop II”\t06.04.2026\nSeminar: “Women’s Entrepreneurship in Cyprus”\t05.04.2026\nWebinar: “Distopian Utopia”\t01.04.2026\nAlumni–Student Meeting: Ceren Özçaka and Öykü Müftügül\t31.03.2026\nWorkshop: “Sculpting Space Through Body”\t30.03.2026\nWebinar: “Reshaping the Cities & Communities”\t30.03.2026\nAlumni Student Meeting: Nafas Taheri\t29.03.2026\n“EXCHANGED EXPERIENCES: DANCE” Artist Talk with Mustafa Kaplan & Filiz Sızanlı\t23.03.2026\nWebinar: “The Animation Pipeline & Career Development: Animation in the Age of AI”\t22.03.2026\nSeminar: “The Role of Freedom of Press and Expression in Democratic Societies”\t16.03.2026\nWorkshop: “Immersive Architecture: XR Technologies in Contemporary Design Practice”\t12.03.2026\nSeminar: “Transformation of Lefkoşa Uray Street and Conservation of Cultural Heritage Through Adaptive Reuse”\t10.03.2026\nSeminar: “Gender Equality” | Mine Atlı\t26.01.2026\nWorkshop: “Experimental Hand Dyeing: Material, Process, Expression”\t26.01.2026\nWebinar: Somatic Dialogue | Berrak Yedek\t21.01.2026\nWorkshop: Pattern Literature\t20.01.2026\nWorkshop: Unstitched: A Creative Reconstruction\t15.01.2026\nGAME EXPO 2026\t15.01.2026\nSeminar: Strong Yet Fragile: Working with the Dancer’s Body – Part II | Münevver Özakalın\t15.01.2026\nSeminar: Creating Small Worlds – The Craft of Narrative Instrumental Music | Asst. Prof. Dr. İnal Bilsel\t12.01.2026\nWebinar: A Contemporary Dance Class is a Process of Personal Growth and Collective Action | Sofia Barka\t12.01.2026\nBring Your Mat to Pilates Event\t12.01.2026\nSeminar: The Turkish Cypriot Theatre Movement and the Nicosia Municipal Theatre | Yaşar Ersoy\t12.01.2026\nWorkshop: “Body and Creativity” | “Beden ve Yaratıcılık” Prof. Aydın Teker\t07.01.2026\nSeminar: “Interdisciplinary Performance Dynamics” | “Disiplinlerarası Performans Dinamikleri” Çağıl Kaya & Tamer Temel\t07.01.2026\nWebinar: “Cultural Encounters in Theatre and Beyond” | “Tiyatroda Kültürel Karşılaşmalar ve Ötesi” Müjdat Albak\t07.01.2026\nWebinar: “Methodology and Practices in Composition-Based Sound” | “Kompozisyon Temelli Ses Üretiminde Metodoloji ve Pratikler” Yiğit Mert Erkmen\t05.01.2026\n? ARUCAD Yaratıcı Yeni Yıl Pazarı Düzenleniyor! / ? ARUCAD Creative New Year Market is Coming!\t12.12.2025\n7th International Congress of Landscape Architecture Research (ICLAR 2025) to Be Held at ARUCAD\t20.11.2025\nARUCAD Cinematic Seeds Festival 2026 Applications Now Open\t17.11.2025\nSayfa Duyuruları\nDuyurular için tıklayınız\nMezunlar\n+\n−\n© Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi",
+     "linkler": [
+      {
+       "t": "Duyurular için tıklayınız",
+       "h": "https://sis.arucad.edu.tr/oibs/start.aspx?gkm=8a347e5149643124ed8dadafdc06a34c49ab5b1fdadc86175466d71f1a826a56389f6e0e51ca6204c56cbdfb4198fd461b7e7b98465a2ab2b24959eb62ef06c7cd7b2b04aa7431f849c44a0194770a9a89062700ce2fa6aa0e402028a7df59e6"
+      }
+     ]
+    },
+    {
+     "url": "https://arucad.edu.tr/arucad/kariyer-ve-mezun-ofisi/",
+     "http": 200,
+     "baslik": "Kariyer ve Mezunlar Daire Başkanlığı - ARUCAD",
+     "metin": "TR\nEN\nARUCAD\nFakülteler\nAraştırma Merkezi\nLisansüstü Eğitim ve Araştırma Enstitüsü\nAtölye Arkın\nKampüs Yaşamı\nDenklik ve Üyelikler\nUluslararası Olanaklar\nARUCAD Journal\nThe Arkın Rodin Collection Gallery\nKütüphane\nLefkoşa Bandabuliya Kampüsü\nBroşür\nKampüs Haritası\nŞikayet, Dilek ve Öneri Formu\nİletişim\nHEMEN BAŞVUR\nSANAL TUR\nADAY ÖĞRENCİ\nKKTC Aday Öğrenci\nTürkiye Aday Öğrenci\nUluslararası Öğrenci\nİLETİŞİM\nKÜTÜPHANE\nGİRİŞ\nAkademisyen Girişi\nÖğrenci Girişi\nPersonel Girişi\nMezun Portalı\nKariyer ve Mezunlar Daire Başkanlığı\nARUCAD Kariyer ve Mezunlar Daire Başkanlığı; öğrencilerimizin ve mezunlarımızın kariyer yolculuklarını destekler, iş ve staj olanaklarına erişimlerini kolaylaştırır, profesyonel yaşama hazırlanmalarına katkı sağlar ve mezunlarımızla ARUCAD arasındaki bağı güçlendirir.\nNeler Yapıyoruz\nSınıf ziyaretleri ve kariyer bilgilendirmeleri\nÖğrenci ve sektör buluşmaları\nMezun ve öğrenci buluşmaları\nCV ve başvuru danışmanlığı\nİş ve staj olanaklarının paylaşılması\nAylık Dijital Mezun Gazetesi\nMezun Portalı ve mezun veri güncellemeleri\nMezuniyet süreçlerinin takibi\nİç paydaş çalışmalarına katkı\nKalite ve sürekli iyileştirme süreçlerine katkı\nÜniversite – sektör iş birliklerinin geliştirilmesi\nHızlı Erişim\nKariyer Desteği Al\nMezun Portalı\nMezun Bilgilerini Güncelle\nMezunlarımız\nMezunlarımız Neler Yapıyor?\nSektörle Buluşuyoruz\nMisyon & Vizyon\nCareer Design Lab\nİş & Staj Olanakları\nMezun Ağı\nİletişim\nMİSYON\nKariyer ve Mezunlar Daire Başkanlığı’nın misyonu; ARUCAD öğrencileri ve mezunlarının istihdam edilebilirlik becerilerini geliştirmek, bilinçli kariyer kararları almalarına destek olmak ve iş yaşamına hazırlık süreçlerinde ihtiyaç duydukları rehberliği sağlamaktır.\nBu kapsamda Ofis; öğrencilerin ve mezunların iş ve staj olanaklarına erişimlerini destekler, etkili CV, ön yazı ve motivasyon mektubu hazırlama, iş arama ve mülakat süreçlerine yönelik danışmanlık hizmetleri sunar. Mezunlarla sürdürülebilir iletişim kurarak mezun bilgilerinin güncel tutulmasını, öğrenciler ile mezunlar arasında kariyer odaklı bağların geliştirilmesini ve üniversite-sektör iş birliklerinin güçlendirilmesini amaçlar.\nVİZYON\nYaratıcı sanatlar, tasarım, iletişim ve sahne sanatları alanlarında öğrencileri ve mezunları iş dünyasıyla buluşturan; kariyer gelişimini eğitim sürecinin ayrılmaz bir parçası haline getiren; güçlü mezun ağı, iş ve staj olanakları, kariyer etkinlikleri ve kurumsal iş birlikleriyle ulusal ve uluslararası düzeyde örnek gösterilen bir kariyer ve mezun ilişkileri merkezi olmaktır.\nKariyer Etkinlikleri\nOyunculuk Bölümü Mezun Buluşması\n20/11/2026\nDevamı »\nMezun–Öğrenci Buluşması | Suzan Su Çırakoğlu\n09/11/2026\nDevamı »\nUluslararası Olanaklar Oturumu: “Küresel Bir Tasarım Kariyerine Giden Yollar”\n15/05/2026\nDevamı »\nPlastik Sanatlar Bölümü Mezun–Öğrenci Buluşma: Hasan Kayıplar ve Kundai Mharadze\n10/05/2026\nDevamı »\nHEMEN BAŞVUR\nSANAL TUR\nADAY ÖĞRENCİ\nİLETİŞİM\nKÜTÜPHANE\nGİRİŞ\nAKADEMİSYEN GİRİŞİ\nÖĞRENCİ GİRİŞİ\nPERSONEL GİRİŞİ\nUluslararası Denklikler\n+90 (392) 650 65 55\ninfo@arucad.edu.tr\nŞair Nedim Street, No:11, Kyrenia\n(via Mersin 10 Turkey), North Cyprus\nFacebook-f\nX-twitter\nInstagram\nTiktok\nLinkedin\nWhatsapp\nYoutube\nTüm Hakları Saklıdır @ 2024. arucad.edu.tr",
+     "linkler": [
+      {
+       "t": "Lisans Akademik Takvim",
+       "h": "https://arucad.edu.tr/lisans-akademik-takvim/"
+      },
+      {
+       "t": "Lisansüstü Akademik Takvim",
+       "h": "https://arucad.edu.tr/lisansustu-akademik-takvim/"
+      }
+     ]
+    }
+   ],
+   "alindi": "2026-12-09T09:30:48+03:00"
+  },
+  {
+   "uni": "Onbeş Kasım Kıbrıs Üniversitesi",
+   "site": "https://onbeskku.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:30:54+03:00"
+  },
+  {
+   "uni": "ODTÜ Kuzey Kıbrıs Kampusu",
+   "site": "https://ncc.metu.edu.tr",
+   "ok": true,
+   "sayfalar": [
+    {
+     "url": "https://ncc.metu.edu.tr/faculty-positions",
+     "hata": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://ncc.metu.edu.tr/faculty-positions\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+     "url": "https://app.ncc.metu.edu.tr/acadpos/login.php",
+     "http": 200,
+     "baslik": "METU NCC Academic Positions System",
+     "metin": "METU NCC Academic Positions\nE-Mail\nPassword\nLOG IN\nForgot your password?\nDon't have an account? Sign Up\n© ODTÜ KKK - KBYM / METU NCC - DIIM",
+     "linkler": []
+    }
+   ],
+   "alindi": "2026-12-09T09:31:51+03:00"
+  },
+  {
+   "uni": "İTÜ-KKTC",
+   "site": "https://kktc.itu.edu.tr",
+   "ok": false,
+   "sayfalar": [],
+   "hata": "ana sayfada münhal/kariyer bağlantısı bulunamadı",
+   "alindi": "2026-12-09T09:32:00+03:00"
+  }
+ ]
+}
