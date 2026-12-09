@@ -1,0 +1,85 @@
+{
+ "_aciklama": "KKTC üniversiteleri. 'munhal' verilirse o sayfalar doğrudan okunur, yoksa ana sayfadaki münhal/kariyer bağlantıları aranır.",
+ "universiteler": [
+  {
+   "uni": "Doğu Akdeniz Üniversitesi",
+   "site": "https://www.emu.edu.tr"
+  },
+  {
+   "uni": "Girne Amerikan Üniversitesi",
+   "site": "https://www.gau.edu.tr"
+  },
+  {
+   "uni": "Yakın Doğu Üniversitesi",
+   "site": "https://neu.edu.tr"
+  },
+  {
+   "uni": "Lefke Avrupa Üniversitesi",
+   "site": "https://www.eul.edu.tr"
+  },
+  {
+   "uni": "Uluslararası Kıbrıs Üniversitesi",
+   "site": "https://www.ciu.edu.tr"
+  },
+  {
+   "uni": "Akdeniz Karpaz Üniversitesi",
+   "site": "https://akun.edu.tr"
+  },
+  {
+   "uni": "Girne Üniversitesi",
+   "site": "https://kyrenia.edu.tr"
+  },
+  {
+   "uni": "Kıbrıs Aydın Üniversitesi",
+   "site": "https://cau.edu.tr"
+  },
+  {
+   "uni": "Kıbrıs Amerikan Üniversitesi",
+   "site": "https://auc.edu.tr"
+  },
+  {
+   "uni": "Uluslararası Final Üniversitesi",
+   "site": "https://final.edu.tr"
+  },
+  {
+   "uni": "Kıbrıs Batı Üniversitesi",
+   "site": "https://kbu.edu.tr"
+  },
+  {
+   "uni": "Rauf Denktaş Üniversitesi",
+   "site": "https://rdu.edu.tr"
+  },
+  {
+   "uni": "Ada Kent Üniversitesi",
+   "site": "https://adakent.edu.tr"
+  },
+  {
+   "uni": "Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
+   "site": "https://kstu.edu.tr"
+  },
+  {
+   "uni": "Bahçeşehir Kıbrıs Üniversitesi",
+   "site": "https://baucyprus.edu.tr"
+  },
+  {
+   "uni": "Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi",
+   "site": "https://arucad.edu.tr"
+  },
+  {
+   "uni": "Onbeş Kasım Kıbrıs Üniversitesi",
+   "site": "https://onbeskku.edu.tr"
+  },
+  {
+   "uni": "ODTÜ Kuzey Kıbrıs Kampusu",
+   "site": "https://ncc.metu.edu.tr",
+   "munhal": [
+    "https://ncc.metu.edu.tr/faculty-positions",
+    "https://app.ncc.metu.edu.tr/acadpos/"
+   ]
+  },
+  {
+   "uni": "İTÜ-KKTC",
+   "site": "https://kktc.itu.edu.tr"
+  }
+ ]
+}

@@ -2,11 +2,13 @@ name: Günlük tarama
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # 05:17 Türkiye saati; sabah görevi 06:47'de okur
+    # Türkiye saatiyle 02:17, 04:17, 06:17, 12:17, 18:17. GitHub zamanlı işleri
+    # bazen atlayabildiği için birden fazla tur var; bilinen ilanlar tekrar açılmaz.
+    - cron: "17 23,1,3,9,15 * * *"
   workflow_dispatch: {}
   push:                    # kod ya da hedef listesi değişince hemen bir tur çalışsın
     branches: [main]
-    paths: ["scraper/**", "targets.json", ".github/workflows/**", "requirements.txt"]
+    paths: ["scraper/**", "targets.json", "kktc_targets.json", ".github/workflows/**", "requirements.txt"]
 
 permissions:
   contents: write
@@ -44,6 +46,12 @@ jobs:
         working-directory: scraper
         run: python kadro.py
 
+      - name: KKTC münhal sayfaları
+        id: kktc
+        continue-on-error: true
+        working-directory: scraper
+        run: python kktc.py
+
       - name: Sonuçları kaydet
         run: |
           git config user.name "isg-tarama-bot"
@@ -57,7 +65,7 @@ jobs:
           fi
 
       - name: Adım başarısızsa işi kırmızı göster
-        if: steps.ilan.outcome == 'failure' || steps.kadro.outcome == 'failure'
+        if: steps.ilan.outcome == 'failure' || steps.kadro.outcome == 'failure' || steps.kktc.outcome == 'failure'
         run: |
-          echo "ilan: ${{ steps.ilan.outcome }}, kadro: ${{ steps.kadro.outcome }}"
+          echo "ilan: ${{ steps.ilan.outcome }}, kadro: ${{ steps.kadro.outcome }}, kktc: ${{ steps.kktc.outcome }}"
           exit 1
