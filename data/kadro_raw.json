@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T09:25:41+03:00",
+ "guncelleme": "2026-12-10T03:13:01+03:00",
  "sayfalar": [
   {
    "uni": "Üsküdar Üniversitesi",
@@ -54,7 +54,7 @@
    "url": "https://issagligi.usak.edu.tr/kadro/akademik",
    "ok": false,
    "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://issagligi.usak.edu.tr/kadro/akademik\", waiting until \"domcontentloaded\"\n",
-   "alindi": "2026-12-09T09:25:13+03:00"
+   "alindi": "2026-12-10T03:12:43+03:00"
   },
   {
    "uni": "Sinop Üniversitesi",
@@ -199,7 +199,7 @@
     "siu@siirt.edu.tr"
    ],
    "metin": "Ana Sayfa\nAkademik Personel\nAkademik Personel\n7 Aralık 2026\nİş Sağlığı ve Güvenliği\nPaylaş\nYazdır\nBu sayfayla ilgili sorunuz mu var? İletişim sayfasından bize ulaşabilirsiniz.",
-   "alindi": "2026-12-09T09:25:31+03:00"
+   "alindi": "2026-12-10T03:12:51+03:00"
   },
   {
    "uni": "Sağlık Bilimleri Üniversitesi",
@@ -273,8 +273,8 @@
    "http": 403,
    "baslik": "Bir dakika lütfen...",
    "epostalar": [],
-   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a671eef8683e6b1d\nCloudflare ile Performans ve Güvenlik\nGizlilik",
-   "alindi": "2026-12-09T09:25:39+03:00"
+   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a6780a692beca1d6\nCloudflare ile Performans ve Güvenlik\nGizlilik",
+   "alindi": "2026-12-10T03:12:58+03:00"
   }
  ]
 }
