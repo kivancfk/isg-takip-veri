@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-10T03:11:16+03:00",
+ "guncelleme": "2026-12-10T18:27:54+03:00",
  "kaynak": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?ats=5&currentPage=1",
  "durum": {
-  "ok": true,
-  "liste_sayfa": 3,
-  "yeni": 3,
-  "hata": []
+  "ok": false,
+  "liste_sayfa": 0,
+  "yeni": 0,
+  "hata": [
+   "liste 1: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?ats=5&currentPage=1\", waiting until \"domcontentloaded\"\n"
+  ]
  },
  "ilanlar": {
   "2319341": {
