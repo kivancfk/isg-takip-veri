@@ -30,9 +30,17 @@ async def pause(lo=1.5, hi=3.0):
     await asyncio.sleep(random.uniform(lo, hi))
 
 
-async def read_list(page, n):
-    await page.goto(LIST_URL.format(page=n), wait_until="domcontentloaded", timeout=60000)
-    await page.wait_for_selector('a[href^="/ilan/"] .search-results-row', timeout=45000)
+async def read_list(page, n, tries=3):
+    """List page with retries: ilan.gov.tr is sometimes slow for a minute."""
+    for i in range(tries):
+        try:
+            await page.goto(LIST_URL.format(page=n), wait_until="domcontentloaded", timeout=90000)
+            await page.wait_for_selector('a[href^="/ilan/"] .search-results-row', timeout=60000)
+            break
+        except Exception:  # noqa: BLE001
+            if i == tries - 1:
+                raise
+            await asyncio.sleep(30 * (i + 1))
     return await page.evaluate(
         """() => [...document.querySelectorAll('a[href^="/ilan/"]')]
               .filter(a => a.querySelector('.search-results-row'))
@@ -164,6 +172,8 @@ async def main():
     ilanlar = prune(ilanlar)
     save("ilan_gov.json", {
         "guncelleme": now,
+        # last run that read the list; the morning task measures data age from this
+        "son_basarili": now if durum["ok"] else store.get("son_basarili", store.get("guncelleme", "")),
         "kaynak": LIST_URL.format(page=1),
         "durum": durum,
         "ilanlar": dict(sorted(ilanlar.items(), key=lambda kv: kv[0], reverse=True)),

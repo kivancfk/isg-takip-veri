@@ -1,6 +1,6 @@
 # İSG akademik takip · tarayıcı verisi
 
-GitHub Actions üzerinde günde beş kez (Türkiye saatiyle 02:17, 04:17, 06:17, 12:17, 18:17) başsız Chromium çalışır ve üç dosya üretir:
+GitHub Actions üzerinde saat başı (xx:41) başsız Chromium çalışır ve üç dosya üretir. ilan.gov.tr liste sayfası açılmazsa 3 kez dener:
 
 | Dosya | İçerik |
 |---|---|

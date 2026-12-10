@@ -10,12 +10,16 @@ import asyncio
 import json
 import random
 import re
+import os
 import sys
+from datetime import datetime
 from urllib.parse import urljoin, urlparse
 
 from playwright.async_api import async_playwright
 
-from common import ROOT, now_iso, save
+from common import ROOT, TR, load, now_iso, save
+
+EVERY_HOURS = float(os.getenv("KKTC_SAAT", "10"))
 
 KW = re.compile(
     r"münhal|munhal|iş ilan|is-ilan|isilan|kariyer|career|vacanc|job|insan kaynak|"
@@ -91,6 +95,14 @@ async def one(page, t):
 
 
 async def main():
+    prev = load("kktc_raw.json", {})
+    try:
+        age = (datetime.now(TR) - datetime.fromisoformat(prev["guncelleme"])).total_seconds() / 3600
+        if age < EVERY_HOURS:
+            print(f"KKTC sayfaları {age:.1f} saat önce okundu, bu tur atlandı")
+            return 0
+    except (KeyError, ValueError):
+        pass
     targets = json.loads((ROOT / "kktc_targets.json").read_text(encoding="utf-8"))["universiteler"]
     out = []
     async with async_playwright() as p:
