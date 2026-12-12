@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T11:43:48+03:00",
+ "guncelleme": "2026-12-12T04:58:52+03:00",
  "sayfalar": [
   {
    "uni": "Üsküdar Üniversitesi",
@@ -54,7 +54,7 @@
    "url": "https://issagligi.usak.edu.tr/kadro/akademik",
    "ok": false,
    "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://issagligi.usak.edu.tr/kadro/akademik\", waiting until \"domcontentloaded\"\n",
-   "alindi": "2026-12-11T11:43:31+03:00"
+   "alindi": "2026-12-12T04:58:18+03:00"
   },
   {
    "uni": "Sinop Üniversitesi",
@@ -193,13 +193,8 @@
    "bolum": "İş Sağlığı ve Güvenliği",
    "url": "https://isg.siirt.edu.tr/tr/icerik/akademik-personel",
    "ok": false,
-   "http": 200,
-   "baslik": "Akademik Personel — İş Sağlığı ve Güvenliği",
-   "epostalar": [
-    "siu@siirt.edu.tr"
-   ],
-   "metin": "Ana Sayfa\nAkademik Personel\nAkademik Personel\n7 Aralık 2026\nİş Sağlığı ve Güvenliği\nPaylaş\nYazdır\nBu sayfayla ilgili sorunuz mu var? İletişim sayfasından bize ulaşabilirsiniz.",
-   "alindi": "2026-12-11T11:43:39+03:00"
+   "hata": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://isg.siirt.edu.tr/tr/icerik/akademik-personel\nCall log:\n  - navigating to \"https://isg.siirt.edu.tr/tr/icerik/akademik-personel\", waiting until \"domcont",
+   "alindi": "2026-12-12T04:58:42+03:00"
   },
   {
    "uni": "Sağlık Bilimleri Üniversitesi",
@@ -273,8 +268,8 @@
    "http": 403,
    "baslik": "Bir dakika lütfen...",
    "epostalar": [],
-   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a6833402d93a463e\nCloudflare ile Performans ve Güvenlik\nGizlilik",
-   "alindi": "2026-12-11T11:43:45+03:00"
+   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a6892033de3812f2\nCloudflare ile Performans ve Güvenlik\nGizlilik",
+   "alindi": "2026-12-12T04:58:48+03:00"
   }
  ]
 }
