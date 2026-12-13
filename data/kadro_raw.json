@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T10:06:39+03:00",
+ "guncelleme": "2026-12-14T02:11:23+03:00",
  "sayfalar": [
   {
    "uni": "Üsküdar Üniversitesi",
@@ -54,7 +54,7 @@
    "url": "https://issagligi.usak.edu.tr/kadro/akademik",
    "ok": false,
    "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://issagligi.usak.edu.tr/kadro/akademik\", waiting until \"domcontentloaded\"\n",
-   "alindi": "2026-12-13T10:06:07+03:00"
+   "alindi": "2026-12-14T02:10:11+03:00"
   },
   {
    "uni": "Sinop Üniversitesi",
@@ -193,8 +193,8 @@
    "bolum": "İş Sağlığı ve Güvenliği",
    "url": "https://isg.siirt.edu.tr/tr/icerik/akademik-personel",
    "ok": false,
-   "hata": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://isg.siirt.edu.tr/tr/icerik/akademik-personel\nCall log:\n  - navigating to \"https://isg.siirt.edu.tr/tr/icerik/akademik-personel\", waiting until \"domcont",
-   "alindi": "2026-12-13T10:06:28+03:00"
+   "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://isg.siirt.edu.tr/tr/icerik/akademik-personel\", waiting until \"domcontentloaded\"\n",
+   "alindi": "2026-12-14T02:11:13+03:00"
   },
   {
    "uni": "Sağlık Bilimleri Üniversitesi",
@@ -268,8 +268,8 @@
    "http": 403,
    "baslik": "Bir dakika lütfen...",
    "epostalar": [],
-   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a693206ece96cf17\nCloudflare ile Performans ve Güvenlik\nGizlilik",
-   "alindi": "2026-12-13T10:06:35+03:00"
+   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a698a5a26f6669e8\nCloudflare ile Performans ve Güvenlik\nGizlilik",
+   "alindi": "2026-12-14T02:11:20+03:00"
   }
  ]
 }
