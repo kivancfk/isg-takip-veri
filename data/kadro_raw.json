@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T00:34:21+03:00",
+ "guncelleme": "2026-12-18T04:04:07+03:00",
  "sayfalar": [
   {
    "uni": "Üsküdar Üniversitesi",
@@ -54,7 +54,7 @@
    "url": "https://issagligi.usak.edu.tr/kadro/akademik",
    "ok": false,
    "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://issagligi.usak.edu.tr/kadro/akademik\", waiting until \"domcontentloaded\"\n",
-   "alindi": "2026-12-18T00:31:42+03:00"
+   "alindi": "2026-12-18T04:01:29+03:00"
   },
   {
    "uni": "Sinop Üniversitesi",
@@ -187,7 +187,7 @@
    "metin": "İş Sağlığı ve Güvenliği\nGenel Bilgi\nHakkımızda\nTarihçe\nMisyon & Vizyon\nYönetim\nProgram Eğitim Çıktıları\nProgram Öğrenme Çıktıları\nPrograma Özgü Ölçütler\nSürekli İyileştirme Politikası\nKomisyonlar\nAkademik Personel\nAnabilim Dalları\nİş Sağlığı Anabilim Dalı\nİş Güvenliği Anabilim Dalı\nLaboratuvarlarımız\nEğitim\nDers Programı\nMüfredat\nDers Bilgi Paketi\nTopluma Katkı\nToplumsal Duyarlılık Faaliyetleri\nÖğrenci Kulüpleri\nDeğişim Programları\nSıkça Sorulan Sorular (S.S.S.)\nİç ve Dış Paydaşlar\nBilimsel Faaliyetler\nMevzuat\nİletişim\nİç Kontrol\nAkademik Personel\nDr. Öğr. Üyesi ABDULLAH TUNÇ\nBölüm Başkanı\natunc@bingol.edu.tr\n5058, +905313976369\nProf. Dr. İBRAHİM HALİL GEÇİBESLER\nİş Sağlığı ve Güvenliği Bölümü\nigecibesler@bingol.edu.tr\n5091 (ofis) 5017 (Merkezi Lab)\nProf. Dr. İBRAHİM YASİN ERDOĞAN\nİş Sağlığı ve Güvenliği Bölümü\nierdogan@bingol.edu.tr\n6008\nProf. Dr. RAMAZAN SOLMAZ\nİş Sağlığı ve Güvenliği Bölümü\nrsolmaz@bingol.edu.tr\n6269\nDoç. Dr. ÖZGÜR ÖZGÜN\nİş Sağlığı ve Güvenliği Bölümü\noozgun@bingol.edu.tr\n5199\nDr. Öğr. Üyesi AZİZE SUDAN ARAN\nİş Sağlığı ve Güvenliği Bölümü\nasudan@bingol.edu.tr\n5324\nArş. Gör. MEHMET TUNÇ\nİş Sağlığı ve Güvenliği Bölümü\nmtunc@bingol.edu.tr\n1767",
    "alindi": "2026-12-08T22:50:02+03:00",
    "son_hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://sbf.bingol.edu.tr/bolumler_/is-sagligi-ve-guvenligi/akademik-personel/\", waiting until \"domcontentloaded\"\n",
-   "son_deneme": "2026-12-18T00:32:44+03:00"
+   "son_deneme": "2026-12-18T04:02:32+03:00"
   },
   {
    "uni": "Siirt Üniversitesi",
@@ -196,7 +196,7 @@
    "url": "https://isg.siirt.edu.tr/tr/icerik/akademik-personel",
    "ok": false,
    "hata": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://isg.siirt.edu.tr/tr/icerik/akademik-personel\nCall log:\n  - navigating to \"https://isg.siirt.edu.tr/tr/icerik/akademik-personel\", waiting until \"domcont",
-   "alindi": "2026-12-18T00:33:08+03:00"
+   "alindi": "2026-12-18T04:02:55+03:00"
   },
   {
    "uni": "Sağlık Bilimleri Üniversitesi",
@@ -245,7 +245,7 @@
    "metin": "Akademik Personel\nProf. Dr. Mustafa N. İlhan : https://websitem.gazi.edu.tr/site/mnilhan\nProf. Dr. Seçil Özkan : https://websitem.gazi.edu.tr/site/ozkans\nProf. Dr. Nur Baran Aksakal : https://websitem.gazi.edu.tr/site/naksakal\nDoç. Dr. Asiye Uğraş Dikmen : https://websitem.gazi.edu.tr/site/asiyedikmen\nhttps://avesis.gazi.edu.tr/11590\nhttps://avesis.gazi.edu.tr/cansuultav\nhttps://avesis.gazi.edu.tr/pinarcetintepe\nhttps://avesis.gazi.edu.tr/volkanmedeni",
    "alindi": "2026-12-08T22:50:37+03:00",
    "son_hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://obs.gazi.edu.tr/oibs/bologna/progAcademicStaff.aspx?lang=tr&curSunit=853434336\", waiting until \"domcontentloaded\"\n",
-   "son_deneme": "2026-12-18T00:34:11+03:00"
+   "son_deneme": "2026-12-18T04:03:58+03:00"
   },
   {
    "uni": "Çanakkale Onsekiz Mart Üniversitesi",
@@ -272,8 +272,8 @@
    "http": 403,
    "baslik": "Bir dakika lütfen...",
    "epostalar": [],
-   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a6b90cfbcc023943\nCloudflare ile Performans ve Güvenlik\nGizlilik",
-   "alindi": "2026-12-18T00:34:17+03:00"
+   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a6ba40485c33ffad\nCloudflare ile Performans ve Güvenlik\nGizlilik",
+   "alindi": "2026-12-18T04:04:04+03:00"
   }
  ]
 }
