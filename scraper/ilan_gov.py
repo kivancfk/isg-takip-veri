@@ -25,6 +25,41 @@ LABELLED_DATE_RX = re.compile(
 )
 SON_FREE_RX = re.compile(r"son\s+başvuru\s+tarihi\s*:?\s*(\d{2}\.\d{2}\.\d{4})", re.I)
 
+# How to apply. Read from the full text (the stored metin is truncated).
+METHOD_RX = {
+    "Online": re.compile(r"e-?devlet|çevrim\s*içi|online|elektronik\s+ortam|başvuru\s+(?:sistemi|modülü|portalı)"
+                         r"|sistem(?:i|imiz)?\s+üzerinden|\.edu\.tr\S*\s+(?:adresi\s+)?üzerinden", re.I),
+    "Elden": re.compile(r"şahsen|elden|bizzat", re.I),
+    "Posta": re.compile(r"(?<![eE]-)(?<![eE]\s)\b(?:posta(?!\s*hizmet)|kargo|iadeli\s+taahhütlü)", re.I),
+    "E-posta": re.compile(r"e-?posta\s+(?:yoluyla|yolu\s+ile|ile|adresine)", re.I),
+}
+APPLY_RX = re.compile(r"başvur|müracaat", re.I)
+NEG_RX = re.compile(r"kabul\s+edilme|dikkate\s+alınma|işleme\s+alınma|geçersiz", re.I)
+UNVAN_RX = {
+    "Profesör": re.compile(r"\bprofesör\b|\bprof\.", re.I),
+    "Doçent": re.compile(r"\bdoçent\b|\bdoç\.", re.I),
+    "Dr. Öğr. Üyesi": re.compile(r"dr\.?\s*öğr(?:\.|etim)\s*üyesi|doktor\s+öğretim\s+üyesi", re.I),
+    "Öğretim Görevlisi": re.compile(r"öğretim\s+görevlisi|öğr\.\s*gör\.", re.I),
+    "Araştırma Görevlisi": re.compile(r"araştırma\s+görevlisi|arş\.\s*gör\.", re.I),
+}
+
+
+def basvuru_fields(text):
+    """Sentences about how to apply, and a rough list of methods (the morning task refines it)."""
+    sents = [x.strip() for x in re.split(r"(?<=[.;:])\s+|\n+", text) if x.strip()]
+    satir, yes, no = [], set(), set()
+    for x in sents:
+        hits = [m for m, rx in METHOD_RX.items() if rx.search(x)]
+        if not hits or not (APPLY_RX.search(x) or "posta" in x.lower()):
+            continue
+        satir.append(x[:300])
+        neg = NEG_RX.search(x) and not re.search(r"gecikme|eksik", x, re.I)
+        (no if neg else yes).update(hits)
+    yontem = [m for m in METHOD_RX if m in yes]
+    unvan = [u for u, rx in UNVAN_RX.items() if rx.search(text)]
+    return {"basvuru_satirlar": satir[:15], "basvuru": yontem,
+            "basvuru_red": [m for m in METHOD_RX if m in no and m not in yes], "unvanlar": unvan}
+
 
 async def pause(lo=1.5, hi=3.0):
     await asyncio.sleep(random.uniform(lo, hi))
@@ -98,6 +133,7 @@ def detail_fields(main, body):
         "isg": bool(isg_lines(main, 1)),
         "isg_satirlar": isg_lines(main),
         "metin": main[:9000],
+        **basvuru_fields(main),
     }
 
 
@@ -165,6 +201,22 @@ async def main():
                 rec["deneme"] = rec.get("deneme", 0) + 1
                 rec["hata"] = f"{type(e).__name__}: {str(e)[:200]}"
                 durum["hata"].append(f"{rec['id']}: {rec['hata']}")
+            await pause()
+
+        # Backfill: open ilanlar still open for application that predate the başvuru fields.
+        t = today()
+        old = [r for r in ilanlar.values() if r.get("metin") and "basvuru_satirlar" not in r
+               and (r.get("son") or "9") >= t and r.get("deneme_b", 0) < 2]
+        old.sort(key=lambda r: (not r.get("isg"), r.get("son") or "9"))
+        durum["basvuru_tamamlanan"] = 0
+        for rec in old[: int(os.getenv("BASVURU_BACKFILL", "60"))]:
+            try:
+                d = await read_detail(page, rec["link"])
+                rec.update(basvuru_fields(d["main"]))
+                durum["basvuru_tamamlanan"] += 1
+            except Exception as e:  # noqa: BLE001
+                rec["deneme_b"] = rec.get("deneme_b", 0) + 1
+                durum["hata"].append(f"{rec['id']} (başvuru): {type(e).__name__}")
             await pause()
 
         await browser.close()
