@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T19:41:52+03:00",
+ "guncelleme": "2027-01-02T22:09:10+03:00",
  "sayfalar": [
   {
    "uni": "Üsküdar Üniversitesi",
@@ -54,7 +54,7 @@
    "url": "https://issagligi.usak.edu.tr/kadro/akademik",
    "ok": false,
    "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://issagligi.usak.edu.tr/kadro/akademik\", waiting until \"domcontentloaded\"\n",
-   "alindi": "2027-01-02T19:37:43+03:00"
+   "alindi": "2027-01-02T22:05:41+03:00"
   },
   {
    "uni": "Sinop Üniversitesi",
@@ -187,7 +187,7 @@
    "metin": "İş Sağlığı ve Güvenliği\nGenel Bilgi\nHakkımızda\nTarihçe\nMisyon & Vizyon\nYönetim\nProgram Eğitim Çıktıları\nProgram Öğrenme Çıktıları\nPrograma Özgü Ölçütler\nSürekli İyileştirme Politikası\nKomisyonlar\nAkademik Personel\nAnabilim Dalları\nİş Sağlığı Anabilim Dalı\nİş Güvenliği Anabilim Dalı\nLaboratuvarlarımız\nEğitim\nDers Programı\nMüfredat\nDers Bilgi Paketi\nTopluma Katkı\nToplumsal Duyarlılık Faaliyetleri\nÖğrenci Kulüpleri\nDeğişim Programları\nSıkça Sorulan Sorular (S.S.S.)\nİç ve Dış Paydaşlar\nBilimsel Faaliyetler\nMevzuat\nİletişim\nİç Kontrol\nAkademik Personel\nDr. Öğr. Üyesi ABDULLAH TUNÇ\nBölüm Başkanı\natunc@bingol.edu.tr\n5058, +905313976369\nProf. Dr. İBRAHİM HALİL GEÇİBESLER\nİş Sağlığı ve Güvenliği Bölümü\nigecibesler@bingol.edu.tr\n5091 (ofis) 5017 (Merkezi Lab)\nProf. Dr. İBRAHİM YASİN ERDOĞAN\nİş Sağlığı ve Güvenliği Bölümü\nierdogan@bingol.edu.tr\n6008\nProf. Dr. RAMAZAN SOLMAZ\nİş Sağlığı ve Güvenliği Bölümü\nrsolmaz@bingol.edu.tr\n6269\nDoç. Dr. ÖZGÜR ÖZGÜN\nİş Sağlığı ve Güvenliği Bölümü\noozgun@bingol.edu.tr\n5199\nDr. Öğr. Üyesi AZİZE SUDAN ARAN\nİş Sağlığı ve Güvenliği Bölümü\nasudan@bingol.edu.tr\n5324\nArş. Gör. MEHMET TUNÇ\nİş Sağlığı ve Güvenliği Bölümü\nmtunc@bingol.edu.tr\n1767",
    "alindi": "2026-12-08T22:50:02+03:00",
    "son_hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://sbf.bingol.edu.tr/bolumler_/is-sagligi-ve-guvenligi/akademik-personel/\", waiting until \"domcontentloaded\"\n",
-   "son_deneme": "2027-01-02T19:39:14+03:00"
+   "son_deneme": "2027-01-02T22:06:44+03:00"
   },
   {
    "uni": "Siirt Üniversitesi",
@@ -196,7 +196,7 @@
    "url": "https://isg.siirt.edu.tr/tr/icerik/akademik-personel",
    "ok": false,
    "hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://isg.siirt.edu.tr/tr/icerik/akademik-personel\", waiting until \"domcontentloaded\"\n",
-   "alindi": "2027-01-02T19:40:16+03:00"
+   "alindi": "2027-01-02T22:07:47+03:00"
   },
   {
    "uni": "Sağlık Bilimleri Üniversitesi",
@@ -245,7 +245,7 @@
    "metin": "Akademik Personel\nProf. Dr. Mustafa N. İlhan : https://websitem.gazi.edu.tr/site/mnilhan\nProf. Dr. Seçil Özkan : https://websitem.gazi.edu.tr/site/ozkans\nProf. Dr. Nur Baran Aksakal : https://websitem.gazi.edu.tr/site/naksakal\nDoç. Dr. Asiye Uğraş Dikmen : https://websitem.gazi.edu.tr/site/asiyedikmen\nhttps://avesis.gazi.edu.tr/11590\nhttps://avesis.gazi.edu.tr/cansuultav\nhttps://avesis.gazi.edu.tr/pinarcetintepe\nhttps://avesis.gazi.edu.tr/volkanmedeni",
    "alindi": "2026-12-08T22:50:37+03:00",
    "son_hata": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://obs.gazi.edu.tr/oibs/bologna/progAcademicStaff.aspx?lang=tr&curSunit=853434336\", waiting until \"domcontentloaded\"\n",
-   "son_deneme": "2027-01-02T19:41:35+03:00"
+   "son_deneme": "2027-01-02T22:08:51+03:00"
   },
   {
    "uni": "Çanakkale Onsekiz Mart Üniversitesi",
@@ -263,7 +263,7 @@
    "metin": "English\nHızlı Erişim\nÇanakkale Onsekiz Mart Üniversitesi\nÇan Uygulamalı Bilimler Fakültesi\nAna Sayfa\nOkulumuz\nBölümler\nPersonel\nÖğrenciler\nStaj\nDİĞER\nArşiv\nFoto Galeri\nİletişim\nAna Sayfa >Personel\nHızlı Erişim\nOkulumuz\nBölümler\nPersonel\nÖğrenciler\nStaj\nKalite Güvence ve İç Kontrol\nÇomü Bilimsel Dergiler\nArşiv\nFoto Galeri\nEtkinlik Takvimi\nİletişim\nPersonel\nBölüm Personeli\nİş Sağlığı ve Güvenliği Bölümü\nÖğretim Üyesi\nDahili\nE-posta\nDoç. Dr.  Mustafa YILDIZ (Bölüm Başkanı)\n34073\nmustafayildizcomu.edu.tr\nDr. Öğr. Üyesi Sertaç Serkan DOĞRU (13/b4 ÇOMÜ Teknik Bilimler MYO)\n34070\ndogrucomu.edu.tr\nDr. Öğr. Üyesi Can KÖSE\n34075\ncankosecomu.edu.tr\nArş. Gör. Dr. Kübra Yılmaz\n34075\nkubra.yilmazcomu.edu.tr\nArş. Gör. İsmail TUNÇ\t \tismail.tunccomu.edu.tr\nUluslararası Ticaret ve İşletmecilik Bölümü\nÖğretim Üyesi\nDahili\nE-posta\nDoç. Dr. Seçil ÖZTÜRK (Bölüm Başkanı)\t34169\tcankosecomu.edu.tr\nDr. Öğr. Üyesi Tolga YALÇINTEKİN (13/b4 ÇOMÜ Çanakkale UBF)\t \ttolga.yalcintekincomu.edu.tr\nDr. Öğr. Üyesi Onur ŞAYLAN\nonursaylancomu.edu.tr\nİdari Personel\nÇan Uygulamalı Bilimler Fakültesi İdari Personel İletişim Formu\nAdı Soyadı\nUnvanı/Görevi\nMail\nDahili No\nİbrahim BAL\nFakülte Sekreteri/ İdari İşler\nibalcomu.edu.tr\n34150\nAhmet TOKAL\nTekniker/Öğrenci İşleri-Yazı İşleri\nahmettokalcomu.edu.tr\n34169\nUmut KAVAK\nBilgisayar İşletmeni/ Muhasebe-Öğrenci İşleri\numutkvkcomu.edu.tr\n34169\nNazmi Girgin\nTekniker\nnazmigirgincomu.edu.tr\n34169\nKübra PEKGÖZ SAÇLI\nMemur/ Evrak Kayıt\nkubra.pekgozcomu.edu.tr\n34103\nUlaş UYSAL\n4/B Destek Personeli\nulas.uysalcomu.edu.tr\n-\nNisanur ÖLEKLİ\n4/B Destek Personeli\nnisanur.oleklicomu.edu.tr\n34103\nEsat KISA\n4/D Personel/ Temizlik İşleri\ncanakkale-17windowslive.com\n-\nÖĞRENCİ\nAkademik Takvim\nÖğrenci Bilgi Sistemi\nÖğrenci İşleri Daire Başkanlığı\nÖğrenci Temsilcileri Konseyi\nYabancı Öğrenciler (YÖS)\nKAMPÜSTE YAŞAM\nEngelsiz Çomü Öğrenci Birimi\nKütüphane\nSosyal Tesisler\nYemek Listesi\nYemekhane Ve Kafeteryalar\nBAĞLANTILAR\nBilgi İşlem D.Bşk.\nDestek Sistemi\nDış İlişkiler Koordinatörlüğü\nErasmus Programı\nFarabi Değişim Programı\nİLETİŞİM\n0286 416 61 88\n0286 416 06 53\ncubyo@comu.edu.tr\n© Copyright 1992-2015 Çanakkale Onsekiz Mart Üniversitesi » Bilgi İşlem Daire Başkanlığı » ÇOMÜ Web Ekibi",
    "alindi": "2026-12-27T17:04:50+03:00",
    "son_hata": "HTTP 200",
-   "son_deneme": "2027-01-02T19:41:43+03:00"
+   "son_deneme": "2027-01-02T22:08:59+03:00"
   },
   {
    "uni": "Yakın Doğu Üniversitesi",
@@ -274,8 +274,8 @@
    "http": 403,
    "baslik": "Bir dakika lütfen...",
    "epostalar": [],
-   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a73b36916a5d1234\nCloudflare ile Performans ve Güvenlik\nGizlilik",
-   "alindi": "2027-01-02T19:41:50+03:00"
+   "metin": "shmyo.neu.edu.tr\nGüvenlik doğrulaması yapılıyor\nBu web sitesi, kötü niyetli botlara karşı korunmak için bir güvenlik hizmeti kullanıyor. Web sitesi bir bot olmadığınızı doğrularken bu sayfa görüntülenir.\nRay ID: a73c0e50e940acf0\nCloudflare ile Performans ve Güvenlik\nGizlilik",
+   "alindi": "2027-01-02T22:09:07+03:00"
   }
  ]
 }
